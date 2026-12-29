@@ -79,15 +79,21 @@ def make_grid(city):
 
 
 def read_on_grid(url, grid, band=1, resampling=Resampling.average,
-                 overview_level=None, nodata=None):
+                 shrink=None, nodata=None):
     """
     Read one band of a map file (from disk or the internet) onto our grid.
 
     Only the part over our city is downloaded, not the whole file.
     Cells without data come back as NaN ("not a number"). Some files use a plain
     number such as 0 for "no data" without saying so; pass it as nodata.
+
+    Very detailed files also hold smaller, ready-made copies of themselves.
+    shrink=8 reads the copy that is 8 times coarser, which is far quicker.
     """
-    options = {} if overview_level is None else {"overview_level": overview_level}
+    options = {}
+    if shrink is not None:
+        with rasterio.open(url) as source:
+            options["overview_level"] = source.overviews(band).index(shrink)
     with rasterio.open(url, **options) as source:
         with WarpedVRT(
             source,
@@ -119,8 +125,8 @@ def save_layers(path, grid, layers):
         compress="deflate", predictor=3, zlevel=9, interleave="band",
     ) as out:
         for number, (name, values) in enumerate(layers.items(), start=1):
-            # Four decimals is more than enough and makes the files smaller.
-            out.write(np.round(values.astype("float32"), 4), number)
+            # Three decimals is more than enough and makes the files smaller.
+            out.write(np.round(values.astype("float32"), 3), number)
             out.set_band_description(number, name)
 
 
