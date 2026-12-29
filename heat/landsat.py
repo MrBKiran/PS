@@ -95,6 +95,15 @@ def vegetation_index(red, near_infrared):
     return (near_infrared - red) / (near_infrared + red + 1e-6)
 
 
+def wetness_index(near_infrared, shortwave_infrared):
+    """
+    NDMI: how much water is in the leaves and the soil. Water soaks up short-wave
+    infrared light, so damp ground looks dark there. Dry dusty ground is below 0.
+    """
+    return ((near_infrared - shortwave_infrared)
+            / (near_infrared + shortwave_infrared + 1e-6))
+
+
 def total_albedo(bands):
     """
     Albedo: share of ALL sunlight that is reflected. White paint is about 0.8,
@@ -163,10 +172,9 @@ def cloud_mask(name, grid):
 # -------------------------------------------------------- all steps together
 
 def load_scene(name, details, grid, water_vapour):
-    """Return temperature, greenness and albedo maps for one satellite pass."""
+    """Return temperature, greenness, wetness and albedo maps for one satellite pass."""
     bands = {b: reflectance(name, details, b, grid) for b in (2, 4, 5, 6, 7)}
     ndvi = vegetation_index(bands[4], bands[5])
-    albedo = total_albedo(bands)
 
     raw_heat = read_on_grid(file_url(name, "B10.TIF"), grid, nodata=0)
     radiance = (raw_heat * float(details["RADIANCE_MULT_BAND_10"])
@@ -179,7 +187,12 @@ def load_scene(name, details, grid, water_vapour):
         water_vapour=water_vapour,
     )
 
-    layers = {"surface_temp": temperature, "ndvi": ndvi, "albedo": albedo}
+    layers = {
+        "surface_temp": temperature,
+        "ndvi": ndvi,
+        "wetness": wetness_index(bands[5], bands[6]),
+        "albedo": total_albedo(bands),
+    }
     hidden = cloud_mask(name, grid)
     for values in layers.values():
         values[hidden] = np.nan
