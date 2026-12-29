@@ -1,0 +1,9 @@
+# Python leftovers
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Big raw downloads. The small, prepared files in data/<city>/ are kept in git.
+data/raw/

@@ -1,0 +1,23 @@
+# Everyday number and table tools
+numpy
+pandas
+scipy
+scikit-learn
+
+# Maps and satellite pictures
+rasterio
+shapely
+matplotlib
+
+# Weather files (ERA5) and OpenStreetMap roads (Overture)
+xarray
+zarr
+gcsfs
+pyarrow
+requests
+
+# "Feels like" heat stress formula from the European weather centre (ECMWF)
+thermofeel
+
+# Small tests
+pytest
