@@ -48,3 +48,39 @@ MAX_CLOUD_PERCENT = 5     # skip pictures cloudier than this
 
 # The model never sees this year while it learns. We use it only as an exam.
 TEST_YEAR = 2021
+
+# ------------------------------------------------------------- cooling ideas
+#
+# How much of each hectare we would treat. These are choices, not measurements.
+
+ROOFS_PAINTED = 0.70          # share of roof area that gets a white coating
+WHITE_ROOF_ALBEDO = 0.55      # new coatings reflect 0.75 or more, dusty ones much less
+OPEN_GROUND_PLANTED = 0.30    # share of open ground that ends up under tree crowns
+ROOFS_PLANTED = 0.25          # share of roof area strong enough for a roof garden
+OPEN_GROUND_FLOODED = 0.10    # share of open ground turned into ponds
+ROADS_COATED = 0.50           # share of road surface that gets a light coating
+LIGHT_ROAD_ALBEDO = 0.30
+
+# Rough prices in rupees per square metre treated. Please replace them with
+# quotes before using the plan for anything real.
+COSTS = {
+    # Reflective coating is 130 to 170 per m2 (CSE report "Cool roofs", 2024 or later).
+    "paint_roofs": 150,
+    # Ahmedabad paid Rs 11.6 crore for 9,000 metro-side trees in 2026, about 12,900
+    # each. We assume a grown crown of 28 m2 (6 m wide).
+    "plant_trees": 460,
+    # Rs 60 to 80 per square foot in an older estimate by CII-Godrej GBC. We doubled
+    # it for price rises since then.
+    "plant_roofs": 1500,
+    # Sakri lake, Ahmedabad: Rs 17.5 crore for 78,858 m2 in 2025.
+    "dig_ponds": 2200,
+    # No good Indian figure found. We assume twice the roof coating, as roads wear faster.
+    "coat_roads": 300,
+}
+
+BUDGET_CRORE = 50             # money for the plan, in crore rupees (1 crore = 10 million)
+
+# How much a cooler surface (roofs, walls, indoor comfort) counts against a cooler
+# street (shade, walking). Equal by default; change it if you disagree.
+SURFACE_COUNTS = 0.5
+STREET_COUNTS = 0.5
