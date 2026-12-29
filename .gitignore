@@ -7,3 +7,6 @@ venv/
 
 # Big raw downloads. The small, prepared files in data/<city>/ are kept in git.
 data/raw/
+
+# The trained model. Step 3 makes it again in about two minutes.
+outputs/*/model.joblib
