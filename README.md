@@ -24,7 +24,7 @@ pip install -r requirements.txt
 python run_all.py
 ```
 
-It takes a minute or two. The maps, charts and tables land in `outputs/ahmedabad`.
+It takes a minute or two, or longer if the computer is busy with other things. The maps, charts and tables land in `outputs/ahmedabad`.
 
 ## What it found in Ahmedabad
 
@@ -133,9 +133,18 @@ brighter or greener. We compared them with the average city cell.
 | became much brighter | 109 | -1.19 °C | -0.88 °C | -0.52 °C |
 | became greener | 866 | -0.17 °C | -0.27 °C | -0.24 °C |
 
-This is the best evidence we have for the cooling figures. It also shows that the model
-is probably a bit too hopeful about greenery. These real changes were much smaller than
-the ones in the plan, so the plan still goes beyond what has been tested.
+This is the best evidence we have for the cooling figures, but it is not proof. Three
+things to keep in mind:
+
+- The real changes were much smaller than the ones in the plan, so the plan goes beyond
+  what has been tested.
+- The model is probably a bit too hopeful about greenery here.
+- We ran the same test in two other cities, and it was mixed. In Delhi, greener cells cooled
+  as predicted (0.89 against 0.90 °C), but brighter cells hardly cooled. In Hyderabad it was
+  the other way round: the brightest cells cooled by more than predicted, and greener cells
+  hardly at all. Those cities have fewer clear passes, so this may be noise.
+
+Try a few roofs and measure them before you spend real money.
 
 ### How good is each ingredient?
 

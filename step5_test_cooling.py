@@ -9,12 +9,12 @@ import numpy as np
 import pandas as pd
 
 from heat import cooling, files, maps
-from heat.grid import load_layers, make_grid
+from heat.grid import load_layers
 
 CRORE = 1e7
 
 
-def summary(results, area, people):
+def summary(results, area):
     """One row per idea, averaged over the hotspot cells."""
     rows = []
     for name, maps_of_idea in results.items():
@@ -35,7 +35,7 @@ def summary(results, area, people):
 
 
 def main():
-    city, grid = files.city(), make_grid(files.city())
+    city = files.city()
     layers = files.load_city_layers()
     model = joblib.load(files.output_path("model.joblib"))
     before = cooling.typical_day(files.load_scenes(), layers, files.load_weather())
@@ -43,7 +43,7 @@ def main():
 
     results = {name: cooling.try_idea(model, before, actions)
                for name, actions in cooling.IDEAS.items()}
-    table = summary(results, hotspots, layers["people"])
+    table = summary(results, hotspots)
     table.round(3).to_csv(files.output_path("cooling_ideas.csv"), index=False)
 
     print(f"If each idea were used in all {hotspots.sum():,} hectares of hotspots:\n")
