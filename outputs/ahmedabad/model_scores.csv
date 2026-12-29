@@ -1,0 +1,11 @@
+exam,model,typical_miss_c,explained
+new places,same everywhere,3.22,0.0
+new places,straight lines,1.661,0.734
+new places,physics only,1.873,0.661
+new places,learning only,1.493,0.785
+new places,physics + learning,1.484,0.787
+new places in 2021,same everywhere,3.355,0.0
+new places in 2021,straight lines,1.623,0.766
+new places in 2021,physics only,1.822,0.705
+new places in 2021,learning only,1.498,0.801
+new places in 2021,physics + learning,1.544,0.788

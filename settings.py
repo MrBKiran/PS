@@ -64,15 +64,16 @@ LIGHT_ROAD_ALBEDO = 0.30
 # Rough prices in rupees per square metre treated. Please replace them with
 # quotes before using the plan for anything real.
 COSTS = {
-    # Reflective coating is 130 to 170 per m2 (CSE report "Cool roofs", 2024 or later).
+    # Reflective paint is 130 to 170 per m2 (Centre for Science and Environment,
+    # "Thermally-Efficient Roofs: The Cool, the Insulated and the Green").
     "paint_roofs": 150,
-    # Ahmedabad paid Rs 11.6 crore for 9,000 metro-side trees in 2026, about 12,900
-    # each. We assume a grown crown of 28 m2 (6 m wide).
+    # Ahmedabad approved Rs 11.6 crore for 9,000 metro-side trees (DeshGujarat, March
+    # 2026), about 12,900 each. We assume a grown crown of 28 m2 (6 m wide).
     "plant_trees": 460,
     # Rs 60 to 80 per square foot in an older estimate by CII-Godrej GBC. We doubled
     # it for price rises since then.
     "plant_roofs": 1500,
-    # Sakri lake, Ahmedabad: Rs 17.5 crore for 78,858 m2 in 2025.
+    # Sakri lake, Ahmedabad: Rs 17.5 crore for a 78,858 m2 site (DeshGujarat, Nov 2025).
     "dig_ponds": 2200,
     # No good Indian figure found. We assume twice the roof coating, as roads wear faster.
     "coat_roads": 300,

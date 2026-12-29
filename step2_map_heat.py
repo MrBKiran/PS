@@ -75,7 +75,7 @@ def main():
                                 " rest of the city (Gi* above 2.58), at least 25 hectares."
                                 " Numbers: the 10 hotspots with the most people.")
     maps.draw_kinds(axes[0], grid, np.where(groups > 0, 2, np.where(inside, 1, 0)),
-                    [(1, "City", "#cfcfcf"), (2, "Hotspot", maps.ORANGE)])
+                    [(1, "City", maps.CITY_GREY), (2, "Hotspot", maps.ORANGE)])
     maps.write_numbers(axes[0], grid, top)
     maps.save(figure, files.output_path("2_hotspots.png"))
 
