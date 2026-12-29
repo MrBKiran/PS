@@ -41,6 +41,15 @@ def hotspot_score(values, inside):
     return np.where(use, (total - expected) / wobble, np.nan)
 
 
+def heat_stress_score(surface_temp, feels_like, inside):
+    """
+    A heat stress hotspot has to pass the test twice: the ground is hotter than
+    in the rest of the city AND it feels hotter to a person standing there.
+    So each cell gets the lower one of its two scores.
+    """
+    return np.minimum(hotspot_score(surface_temp, inside), hotspot_score(feels_like, inside))
+
+
 def number_hotspots(score):
     """Give every connected hotspot its own number (0 means "not a hotspot")."""
     groups, count = label(np.nan_to_num(score) > CERTAIN)
