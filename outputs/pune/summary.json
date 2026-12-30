@@ -1,0 +1,70 @@
+{
+  "season": "March to May",
+  "passes": 29.0,
+  "passes_in_test_year": 4.0,
+  "city_surface_c": 44.272,
+  "city_feels_like_c": 35.968,
+  "hotspots": 39.0,
+  "hotspot_ha": 2641.0,
+  "hotspot_people": 252052.0,
+  "hotspot_surface_c": 47.401,
+  "hotspots_hot_again": 0.721,
+  "biggest_hotspots": [
+    "Mahesh Society",
+    "Yewalewadi",
+    "Wagholi"
+  ],
+  "miss_c": 1.367,
+  "explained": 0.722,
+  "miss_test_year_c": 1.493,
+  "explained_test_year": 0.61,
+  "miss_whole_day_c": 1.949,
+  "share_from_the_day": 0.573,
+  "factories_hotter_than_homes_c": 2.429,
+  "trees_cooler_than_homes_c": 3.934,
+  "drivers": {
+    "Dry or damp surface": 0.73,
+    "Buildings and roads": 0.45,
+    "Vegetation": 0.27,
+    "Other land cover": 0.05,
+    "Reflectivity": 0.03
+  },
+  "ideas": {
+    "White roofs and trees": {
+      "surface": 1.97,
+      "street": 0.79
+    },
+    "Ponds": {
+      "surface": 1.9,
+      "street": 0.27
+    },
+    "White roofs": {
+      "surface": 1.51,
+      "street": -0.0
+    },
+    "Trees": {
+      "surface": 0.94,
+      "street": 0.79
+    },
+    "Roof gardens": {
+      "surface": 0.18,
+      "street": -0.0
+    },
+    "Light roads": {
+      "surface": 0.01,
+      "street": -0.07
+    }
+  },
+  "plan_ha": 1306.0,
+  "plan_people": 191354.094,
+  "plan_cost_crore": 49.975,
+  "plan_surface_c": 2.094,
+  "plan_street_c": 0.055,
+  "plan_mix": {
+    "White roofs": 1170,
+    "White roofs and trees": 98,
+    "Ponds": 31,
+    "Trees": 7
+  },
+  "white_roofs_only": 0.693
+}

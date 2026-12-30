@@ -1,0 +1,69 @@
+{
+  "season": "March to May",
+  "passes": 28.0,
+  "passes_in_test_year": 5.0,
+  "city_surface_c": 42.289,
+  "city_feels_like_c": 37.806,
+  "hotspots": 38.0,
+  "hotspot_ha": 5371.0,
+  "hotspot_people": 727147.0,
+  "hotspot_surface_c": 44.412,
+  "hotspots_hot_again": 0.551,
+  "biggest_hotspots": [
+    "Jahangirabad",
+    "Nagarjuna Hills",
+    "Ward 13 Hayath Nagar"
+  ],
+  "miss_c": 1.448,
+  "explained": 0.487,
+  "miss_test_year_c": 1.119,
+  "explained_test_year": 0.537,
+  "miss_whole_day_c": 3.005,
+  "share_from_the_day": 0.638,
+  "factories_hotter_than_homes_c": 2.349,
+  "trees_cooler_than_homes_c": 1.759,
+  "drivers": {
+    "Dry or damp surface": 0.96,
+    "Buildings and roads": 0.28,
+    "Vegetation": 0.17,
+    "Reflectivity": 0.09,
+    "Other land cover": 0.02
+  },
+  "ideas": {
+    "White roofs and trees": {
+      "surface": 2.1,
+      "street": 0.62
+    },
+    "White roofs": {
+      "surface": 1.96,
+      "street": -0.0
+    },
+    "Ponds": {
+      "surface": 0.97,
+      "street": 0.14
+    },
+    "Trees": {
+      "surface": 0.33,
+      "street": 0.62
+    },
+    "Roof gardens": {
+      "surface": 0.11,
+      "street": -0.0
+    },
+    "Light roads": {
+      "surface": -0.0,
+      "street": -0.07
+    }
+  },
+  "plan_ha": 1329.0,
+  "plan_people": 299176.688,
+  "plan_cost_crore": 49.999,
+  "plan_surface_c": 2.779,
+  "plan_street_c": 0.0,
+  "plan_mix": {
+    "White roofs": 1325,
+    "White roofs and trees": 3,
+    "Ponds": 1
+  },
+  "white_roofs_only": 0.522
+}

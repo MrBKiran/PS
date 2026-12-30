@@ -1,0 +1,1182 @@
+lat,lon,near,do,surface_cooling_c,street_cooling_c,cost_lakh,people
+22.6559,88.4419,Dum Dum,White roofs,2.7927,-0.0,3.0765,433.0
+22.655,88.4409,Dum Dum,White roofs,3.11,-0.0,3.885,1266.9
+22.6541,88.4409,Dum Dum,White roofs,2.5177,0.0,2.8035,598.2
+22.6532,88.4389,Dum Dum,White roofs,1.9289,0.0,1.533,1129.7
+22.6532,88.4399,Dum Dum,White roofs,2.4472,-0.0,1.869,1056.7
+22.6523,88.4389,Dum Dum,White roofs,0.8152,-0.0,0.756,1211.7
+22.6523,88.4399,Dum Dum,White roofs,0.9424,-0.0,0.987,628.9
+22.6514,88.4389,Dum Dum,White roofs,1.5611,-0.0,1.407,1055.2
+22.6397,88.4359,Rajarhat Gopalpur,White roofs,2.4837,-0.0,3.843,697.2
+22.6379,88.4398,Rajarhat Gopalpur,White roofs,1.6947,-0.0,1.2075,424.4
+22.637,88.4378,Rajarhat Gopalpur,White roofs,2.1994,-0.0,4.431,1496.2
+22.637,88.4388,Rajarhat Gopalpur,White roofs,3.9798,-0.0,3.255,1274.2
+22.637,88.4397,Rajarhat Gopalpur,White roofs,4.1631,-0.0,3.1395,995.7
+22.637,88.4407,Rajarhat Gopalpur,White roofs,2.3741,-0.0,3.78,840.6
+22.6361,88.4388,Rajarhat Gopalpur,White roofs,2.9148,-0.0,3.948,1573.5
+22.6361,88.4397,Rajarhat Gopalpur,White roofs,1.5891,-0.0,4.977,1328.8
+22.6361,88.4407,Rajarhat Gopalpur,White roofs,2.739,-0.0,4.452,1481.1
+22.6289,88.3317,Bally,White roofs,8.0634,-0.0,5.817,279.8
+22.6289,88.3336,Bally,White roofs,4.6721,-0.0,5.376,460.0
+22.6289,88.3346,Bally,White roofs,5.6338,-0.0,5.796,476.8
+22.628,88.3307,Bally,White roofs,6.7553,-0.0,5.943,335.0
+22.628,88.3346,Bally,White roofs,4.2767,-0.0,3.045,459.3
+22.6271,88.3336,Bally,White roofs,8.4406,-0.0,6.615,395.9
+22.6262,88.3297,Bally,White roofs,3.347,-0.0,2.1315,296.6
+22.6262,88.3316,Bally,White roofs,4.4556,-0.0,2.1315,216.4
+22.6262,88.3336,Bally,White roofs,7.7646,-0.0,5.3445,305.8
+22.6261,88.3346,Bally,White roofs,8.4109,-0.0,5.8485,343.2
+22.6252,88.3355,Bally,White roofs,5.5505,-0.0,3.759,357.2
+22.6252,88.3365,Bally,White roofs,6.4828,-0.0,4.4835,297.5
+22.6249,88.3735,Cossipore,White roofs,6.0182,-0.0,5.523,1203.8
+22.6249,88.3744,Cossipore,White roofs,7.2135,-0.0,6.909,1514.9
+22.624,88.3744,Cossipore,White roofs,5.7521,-0.0,4.7565,1309.2
+22.624,88.3754,Cossipore,White roofs,4.8415,-0.0,3.969,1563.9
+22.624,88.3764,Cossipore,White roofs,6.7465,-0.0,9.1245,1219.3
+22.624,88.3793,Greater Kolkata,White roofs,4.912,-0.0,5.061,1304.3
+22.624,88.3803,Greater Kolkata,White roofs and trees,6.2842,0.0554,8.9157,1208.6
+22.6239,88.3812,Greater Kolkata,White roofs,5.5968,-0.0,7.056,1715.3
+22.6239,88.3822,Greater Kolkata,White roofs and trees,5.009,0.0856,8.7342,1519.0
+22.6239,88.3832,Greater Kolkata,White roofs,4.8443,-0.0,5.943,1405.0
+22.6231,88.3725,Cossipore,White roofs,4.4996,-0.0,3.003,1319.5
+22.6231,88.3744,Cossipore,White roofs,5.0799,-0.0,6.657,1708.6
+22.6231,88.3754,Cossipore,White roofs,3.5351,-0.0,3.6645,977.6
+22.6231,88.3783,Greater Kolkata,White roofs,4.7282,-0.0,4.452,1019.8
+22.6231,88.3793,Greater Kolkata,White roofs,5.1911,-0.0,4.284,1328.6
+22.6231,88.3803,Greater Kolkata,White roofs,5.3389,-0.0,3.6435,1206.8
+22.623,88.3812,Greater Kolkata,White roofs,4.4583,-0.0,5.103,1381.8
+22.623,88.3822,Greater Kolkata,White roofs,5.5858,-0.0,5.817,869.0
+22.6222,88.3715,Cossipore,White roofs,5.6882,-0.0,4.956,324.2
+22.6222,88.3725,Cossipore,White roofs,4.4681,-0.0,3.0555,533.7
+22.6222,88.3734,Cossipore,White roofs,5.19,-0.0,7.1925,1218.3
+22.6222,88.3744,Cossipore,White roofs,5.7471,-0.0,6.531,1232.6
+22.6222,88.3754,Cossipore,White roofs,3.4506,-0.0,2.9715,1128.8
+22.6222,88.3783,Greater Kolkata,White roofs,6.024,-0.0,5.061,1393.6
+22.6222,88.3793,Greater Kolkata,White roofs,4.9045,-0.0,4.221,1137.6
+22.6221,88.3802,Greater Kolkata,White roofs,4.8748,-0.0,4.179,890.7
+22.6221,88.3812,Greater Kolkata,White roofs,3.8521,-0.0,3.1605,935.7
+22.6213,88.3715,Cossipore,White roofs,6.3512,-0.0,5.019,768.8
+22.6213,88.3734,Cossipore,White roofs,6.07,-0.0,7.623,915.7
+22.6213,88.3744,Cossipore,White roofs,6.2495,-0.0,7.6125,1451.0
+22.6213,88.3754,Cossipore,White roofs,3.3751,-0.0,2.5515,726.4
+22.6213,88.3763,Cossipore,White roofs,4.9822,-0.0,4.0845,1030.9
+22.6213,88.3773,Cossipore,White roofs,3.9823,-0.0,3.843,1167.3
+22.6213,88.3783,Greater Kolkata,White roofs,5.8389,-0.0,5.544,1011.8
+22.6213,88.3793,Greater Kolkata,White roofs,5.859,-0.0,4.893,884.0
+22.6212,88.3802,Greater Kolkata,White roofs,4.1051,-0.0,4.032,571.8
+22.6212,88.3812,Greater Kolkata,White roofs,2.5918,0.0,2.0685,1178.4
+22.6204,88.3705,Cossipore,White roofs,5.6349,-0.0,4.5885,1254.7
+22.6204,88.3715,Cossipore,White roofs,3.9972,-0.0,5.103,724.8
+22.6204,88.3724,Cossipore,White roofs,5.034,0.0,4.9245,1093.7
+22.6204,88.3734,Cossipore,White roofs,4.5361,-0.0,4.368,1030.3
+22.6204,88.3744,Cossipore,White roofs,5.977,0.0,7.1925,1282.7
+22.6204,88.3763,Cossipore,White roofs,1.5791,0.0,1.575,656.8
+22.6204,88.3783,Greater Kolkata,White roofs,2.5607,-0.0,2.436,1525.6
+22.6204,88.3793,Greater Kolkata,White roofs,4.6492,0.0012,3.4755,457.1
+22.6203,88.3802,Greater Kolkata,White roofs,5.9737,-0.0,7.5075,1054.4
+22.6203,88.3812,Greater Kolkata,White roofs,5.8704,0.0,7.0875,1140.3
+22.6197,88.3462,Chitpur,White roofs,4.1909,-0.0,3.78,508.4
+22.6197,88.3481,Chitpur,White roofs,1.6666,-0.0,1.2075,376.9
+22.6196,88.3569,Chitpur,White roofs,5.0899,-0.0,4.851,534.1
+22.6196,88.3578,Chitpur,White roofs,5.1272,-0.0,3.927,447.4
+22.6195,88.3695,Chitpur,White roofs,5.2737,-0.0,4.1685,1077.7
+22.6195,88.3705,Chitpur,White roofs,5.2692,-0.0,5.1765,1314.7
+22.6195,88.3724,Cossipore,White roofs,5.8836,-0.0,6.447,937.6
+22.6195,88.3734,Cossipore,White roofs,5.2726,-0.0,6.0165,1619.7
+22.6195,88.3744,Cossipore,White roofs,5.7697,-0.0,7.119,1050.9
+22.6195,88.3754,Cossipore,White roofs,2.7131,-0.0,2.457,1164.9
+22.6195,88.3763,Cossipore,White roofs,5.7412,-0.0,6.7725,1674.4
+22.6195,88.3773,Cossipore,White roofs,5.7797,-0.0,4.5675,832.3
+22.6195,88.3783,Greater Kolkata,White roofs,7.645,-0.0,7.1085,1330.8
+22.6194,88.3792,Greater Kolkata,White roofs,4.6949,-0.0,3.3915,709.5
+22.6194,88.3802,Greater Kolkata,White roofs,6.7438,0.0,6.447,940.8
+22.6188,88.3442,Bag Bazar,White roofs,4.1952,-0.0,4.389,484.9
+22.6188,88.3452,Chitpur,White roofs,2.7922,-0.0,1.5435,366.8
+22.6188,88.3462,Chitpur,White roofs,5.3404,-0.0,3.0765,470.0
+22.6188,88.3471,Chitpur,White roofs,5.0474,-0.0,5.4915,562.7
+22.6188,88.3491,Chitpur,White roofs,3.5421,-0.0,5.145,586.1
+22.6188,88.351,Chitpur,White roofs,4.0583,-0.0,3.087,633.6
+22.6187,88.3559,Chitpur,White roofs,4.9774,-0.0,6.5835,563.3
+22.6187,88.3569,Chitpur,White roofs,5.1537,-0.0,4.221,448.6
+22.6187,88.3578,Chitpur,White roofs,4.6451,-0.0,5.859,635.0
+22.6187,88.3588,Chitpur,White roofs,5.3772,-0.0,5.817,576.8
+22.6186,88.3695,Chitpur,White roofs,6.1888,-0.0,6.657,1263.3
+22.6186,88.3705,Chitpur,White roofs,4.6862,-0.0,3.8955,349.2
+22.6186,88.3715,Cossipore,White roofs,3.9105,-0.0,2.877,1134.9
+22.6186,88.3724,Cossipore,White roofs,5.3961,-0.0,4.557,552.9
+22.6186,88.3734,Cossipore,White roofs,3.8241,-0.0,2.4045,1034.7
+22.6186,88.3744,Cossipore,White roofs,3.3376,0.0,2.8035,1193.3
+22.6186,88.3753,Cossipore,White roofs,1.7285,-0.0,1.449,1251.8
+22.6186,88.3763,Cossipore,White roofs,4.2139,-0.0,5.8275,1844.3
+22.6186,88.3773,Greater Kolkata,White roofs and trees,4.9742,0.2491,10.4001,1605.3
+22.6186,88.3783,Greater Kolkata,White roofs,5.8166,-0.0,4.9245,1256.3
+22.6185,88.3792,Greater Kolkata,White roofs,4.3001,-0.0,2.52,692.1
+22.6185,88.3802,Greater Kolkata,White roofs,4.949,-0.0,3.843,796.7
+22.6179,88.3432,Bag Bazar,White roofs,4.8094,-0.0,2.289,422.2
+22.6179,88.3442,Bag Bazar,White roofs,5.2729,-0.0,3.1605,352.3
+22.6179,88.3452,Bag Bazar,White roofs,5.0014,-0.0,2.3835,422.1
+22.6179,88.3462,Bag Bazar,White roofs,5.6325,0.0,5.3235,537.2
+22.6179,88.3481,Chitpur,White roofs,2.7865,-0.0,3.087,494.7
+22.6179,88.3491,Chitpur,White roofs,3.7778,0.0,5.145,573.9
+22.6179,88.35,Chitpur,White roofs,3.069,-0.0,2.9925,469.4
+22.6179,88.351,Chitpur,White roofs,5.2158,-0.0,3.171,615.7
+22.6179,88.352,Chitpur,White roofs,6.163,-0.0,6.6045,534.1
+22.6179,88.3539,Chitpur,White roofs,4.4882,-0.0,2.4885,236.7
+22.6178,88.3549,Chitpur,White roofs,3.7712,-0.0,2.4675,319.0
+22.6178,88.3578,Chitpur,White roofs,4.2776,-0.0,5.775,559.3
+22.6177,88.3695,Chitpur,White roofs,3.2006,-0.0,3.6435,1394.9
+22.6177,88.3705,Chitpur,White roofs,3.1723,-0.0,3.255,1046.0
+22.6177,88.3714,Chitpur,White roofs,2.4885,0.0,1.4805,1043.5
+22.6177,88.3724,Cossipore,White roofs,5.5087,-0.0,6.237,1390.2
+22.6177,88.3734,Cossipore,White roofs,3.3825,-0.0,2.7405,1264.7
+22.6177,88.3744,Cossipore,White roofs,2.9966,-0.0,3.024,1930.8
+22.6177,88.3753,Cossipore,White roofs,3.2696,-0.0,2.52,790.2
+22.6177,88.3763,Cossipore,White roofs,3.2533,-0.0,4.011,1041.2
+22.6177,88.3773,Greater Kolkata,White roofs,5.5818,-0.0,6.9195,1843.6
+22.6176,88.3783,Greater Kolkata,White roofs,7.7205,-0.0,6.8355,887.3
+22.6176,88.3792,Greater Kolkata,White roofs,3.8192,-0.0,2.709,740.0
+22.6176,88.3802,Greater Kolkata,White roofs,4.212,-0.0,3.087,575.4
+22.6171,88.3403,Bag Bazar,White roofs,2.0788,-0.0,1.239,269.0
+22.6171,88.3413,Bag Bazar,White roofs,6.3686,-0.0,5.712,443.0
+22.6171,88.3423,Bag Bazar,White roofs,6.3982,-0.0,6.216,577.2
+22.617,88.3432,Bag Bazar,White roofs,6.8603,-0.0,5.5125,587.7
+22.617,88.3442,Bag Bazar,White roofs,5.4807,-0.0,3.9795,525.3
+22.617,88.3452,Bag Bazar,White roofs,5.3785,-0.0,4.0005,436.9
+22.617,88.3461,Bag Bazar,White roofs,4.8974,-0.0,5.817,568.1
+22.617,88.3481,Bag Bazar,White roofs,4.92,-0.0,4.011,446.6
+22.617,88.3491,Chitpur,White roofs,7.102,-0.0,5.544,526.9
+22.617,88.35,Chitpur,White roofs,6.8319,-0.0,3.717,521.8
+22.617,88.351,Chitpur,White roofs,6.0011,-0.0,4.3995,636.6
+22.617,88.352,Chitpur,White roofs,8.6248,-0.0,6.6045,472.2
+22.617,88.353,Chitpur,White roofs,6.194,-0.0,3.927,510.0
+22.617,88.3539,Chitpur,White roofs,5.3253,-0.0,4.1475,431.1
+22.6169,88.3588,Chitpur,White roofs,4.9719,-0.0,7.539,624.4
+22.6168,88.3695,Chitpur,White roofs,2.7921,-0.0,1.6485,482.3
+22.6168,88.3705,Chitpur,White roofs,2.8336,-0.0,4.851,1777.8
+22.6168,88.3714,Chitpur,White roofs,4.2203,-0.0,6.8355,1211.1
+22.6168,88.3724,Chitpur,White roofs,4.0039,-0.0,5.103,1409.0
+22.6168,88.3734,Cossipore,White roofs,3.2442,-0.0,2.289,1332.7
+22.6168,88.3744,Cossipore,White roofs,2.5313,-0.0,2.079,1248.6
+22.6168,88.3753,Cossipore,White roofs,3.1225,-0.0,1.953,652.9
+22.6168,88.3763,Cossipore,White roofs,5.7754,-0.0,4.7565,919.5
+22.6168,88.3773,Greater Kolkata,White roofs,5.0477,-0.0,5.229,1402.3
+22.6167,88.3782,Greater Kolkata,White roofs,4.5606,-0.0,5.2605,1527.3
+22.6167,88.3792,Greater Kolkata,White roofs,3.5653,-0.0,2.247,948.8
+22.6167,88.3802,Greater Kolkata,White roofs,6.0594,-0.0,6.447,1274.6
+22.6162,88.3315,Bally,White roofs,5.1633,-0.0,4.2525,563.0
+22.6162,88.3393,Bag Bazar,White roofs,7.8641,-0.0,6.5835,459.3
+22.6162,88.3403,Bag Bazar,White roofs,7.2981,0.0,6.657,674.0
+22.6162,88.3413,Bag Bazar,White roofs,7.1796,-0.0,6.0165,619.3
+22.6161,88.3422,Bag Bazar,White roofs,7.6768,-0.0,5.0715,692.4
+22.6161,88.3432,Bag Bazar,White roofs,7.2012,-0.0,5.208,422.8
+22.6161,88.3442,Bag Bazar,White roofs,5.4877,-0.0,2.6355,344.1
+22.6161,88.3452,Bag Bazar,White roofs,5.6363,-0.0,4.1475,364.3
+22.6161,88.3461,Bag Bazar,White roofs,5.1204,-0.0,4.221,456.2
+22.6161,88.3491,Bag Bazar,White roofs,4.5139,-0.0,2.9925,429.8
+22.6161,88.35,Bag Bazar,White roofs,5.5351,-0.0,5.103,555.7
+22.6161,88.351,Chitpur,White roofs,7.5412,-0.0,5.124,552.2
+22.6161,88.352,Chitpur,White roofs,6.2561,-0.0,4.788,526.1
+22.6161,88.3529,Chitpur,White roofs,6.8361,-0.0,6.048,570.4
+22.6161,88.3539,Chitpur,White roofs,4.1253,-0.0,2.772,487.4
+22.616,88.3549,Chitpur,White roofs,3.3075,0.0,1.869,400.4
+22.616,88.3559,Chitpur,White roofs,5.3401,-0.0,5.4915,560.5
+22.616,88.3568,Chitpur,White roofs,5.6387,-0.0,7.3395,483.5
+22.616,88.3578,Chitpur,White roofs,4.3707,-0.0,5.628,565.6
+22.616,88.3588,Chitpur,White roofs,4.6203,-0.0,5.8275,512.8
+22.6159,88.3695,Chitpur,White roofs,4.5457,-0.0,3.003,534.3
+22.6159,88.3705,Chitpur,White roofs,6.1164,-0.0,5.9325,1636.0
+22.6159,88.3714,Chitpur,White roofs,5.8495,-0.0,5.061,1120.4
+22.6159,88.3724,Chitpur,White roofs,5.9963,-0.0,5.0085,947.2
+22.6159,88.3734,Cossipore,White roofs,3.9213,-0.0,2.541,1319.7
+22.6159,88.3743,Cossipore,White roofs,2.1505,-0.0,1.533,843.1
+22.6159,88.3753,Cossipore,White roofs,1.2297,-0.0,1.2915,803.1
+22.6159,88.3763,Cossipore,White roofs,4.3426,-0.0,4.473,495.9
+22.6159,88.3773,Greater Kolkata,White roofs,3.9091,-0.0,4.389,1382.7
+22.6158,88.3782,Greater Kolkata,White roofs,3.4326,-0.0,2.961,569.6
+22.6158,88.3792,Greater Kolkata,White roofs,1.5753,-0.0,1.8795,779.5
+22.6158,88.3821,Greater Kolkata,White roofs,5.5713,-0.0,5.985,601.0
+22.6153,88.3306,Howrah Maidan,White roofs,4.8656,-0.0,3.78,684.0
+22.6153,88.3325,Bag Bazar,White roofs,5.4413,-0.0,4.704,535.3
+22.6153,88.3393,Bag Bazar,White roofs,6.0466,-0.0,4.347,663.9
+22.6153,88.3403,Bag Bazar,White roofs,4.8556,-0.0,4.809,600.0
+22.6153,88.3413,Bag Bazar,White roofs,6.3268,-0.0,8.7885,649.0
+22.6152,88.3422,Bag Bazar,White roofs,6.5433,-0.0,6.6045,629.4
+22.6152,88.3432,Bag Bazar,White roofs,6.3343,-0.0,4.5885,277.9
+22.6152,88.3442,Bag Bazar,White roofs,4.4974,-0.0,2.919,577.6
+22.6152,88.3452,Bag Bazar,White roofs,6.718,-0.0,4.809,583.7
+22.6152,88.349,Bag Bazar,White roofs,5.6207,0.0,4.683,328.3
+22.6152,88.35,Bag Bazar,White roofs,5.6128,-0.0,3.927,555.8
+22.6152,88.351,Bag Bazar,White roofs,6.0148,-0.0,3.8325,606.3
+22.6152,88.352,Bag Bazar,White roofs,5.3056,0.0,5.4915,636.5
+22.6152,88.3529,Bag Bazar,White roofs,5.2363,-0.0,5.439,574.4
+22.6151,88.3549,Chitpur,White roofs,4.4479,-0.0,4.8195,405.1
+22.6151,88.3559,Chitpur,White roofs,4.8771,-0.0,5.1765,560.1
+22.6151,88.3578,Chitpur,White roofs,2.7936,-0.0,3.297,551.9
+22.6151,88.3588,Chitpur,White roofs,5.2221,-0.0,4.053,558.3
+22.615,88.3695,Chitpur,White roofs,4.9625,-0.0,3.843,1223.8
+22.615,88.3704,Chitpur,White roofs,4.8414,-0.0,3.9795,1229.7
+22.615,88.3714,Chitpur,White roofs,6.9097,0.0,4.788,1302.1
+22.615,88.3724,Chitpur,White roofs,7.9662,-0.0,5.8275,1200.3
+22.615,88.3734,Chitpur,White roofs,4.6753,-0.0,3.276,1049.9
+22.615,88.3743,Cossipore,White roofs,1.2901,-0.0,0.756,837.7
+22.615,88.3753,Cossipore,White roofs,1.8667,-0.0,1.533,786.6
+22.615,88.3763,Cossipore,White roofs,2.7834,-0.0,3.927,1130.5
+22.6149,88.3773,Greater Kolkata,White roofs,2.9404,-0.0,2.856,1082.8
+22.6149,88.3782,Greater Kolkata,White roofs,2.1523,-0.0,2.331,512.7
+22.6149,88.3792,Greater Kolkata,White roofs,4.49,-0.0,4.7565,920.7
+22.6149,88.3802,Greater Kolkata,White roofs,3.8282,-0.0,3.591,1103.0
+22.6149,88.3811,Greater Kolkata,White roofs,4.2225,-0.0,3.612,604.9
+22.6149,88.3821,Greater Kolkata,White roofs,5.0098,0.0,5.4285,1632.2
+22.6149,88.3831,Greater Kolkata,White roofs,4.5282,0.0,4.5885,831.4
+22.6145,88.3286,Howrah Maidan,White roofs,3.9235,0.0,2.919,514.2
+22.6144,88.3296,Howrah Maidan,White roofs,3.6201,-0.0,2.961,542.0
+22.6144,88.3306,Howrah Maidan,White roofs,4.7547,-0.0,3.8955,594.5
+22.6144,88.3315,Bag Bazar,White roofs,4.2145,-0.0,2.9925,542.8
+22.6144,88.3325,Bag Bazar,White roofs,7.3355,-0.0,4.5675,458.0
+22.6144,88.3335,Bag Bazar,White roofs,7.3547,-0.0,5.964,378.7
+22.6144,88.3344,Bag Bazar,White roofs,5.543,-0.0,3.465,325.6
+22.6144,88.3383,Bag Bazar,White roofs,1.1527,-0.0,0.6405,284.4
+22.6144,88.3393,Bag Bazar,White roofs,7.0262,-0.0,6.237,679.2
+22.6144,88.3403,Bag Bazar,White roofs,5.6681,-0.0,5.985,504.0
+22.6144,88.3413,Bag Bazar,White roofs,5.0159,-0.0,2.289,513.4
+22.6143,88.3422,Bag Bazar,White roofs,5.8814,-0.0,4.641,543.7
+22.6143,88.3432,Bag Bazar,White roofs,7.7212,-0.0,6.4365,451.4
+22.6143,88.3442,Bag Bazar,White roofs,4.4271,-0.0,3.087,322.4
+22.6143,88.35,Bag Bazar,White roofs,5.9082,-0.0,5.1555,325.4
+22.6143,88.351,Bag Bazar,White roofs,4.5474,-0.0,4.767,474.3
+22.6143,88.352,Bag Bazar,White roofs,4.9179,0.0,4.5885,629.6
+22.6143,88.3529,Bag Bazar,White roofs,4.7919,-0.0,4.809,387.8
+22.6142,88.3539,Bag Bazar,White roofs,4.181,0.0,5.124,464.1
+22.6142,88.3549,Bag Bazar,White roofs,5.439,-0.0,6.3315,532.2
+22.6142,88.3558,Chitpur,White roofs,5.7403,-0.0,7.119,625.8
+22.6141,88.3695,Chitpur,White roofs,6.0539,-0.0,7.833,1104.7
+22.6141,88.3704,Chitpur,White roofs,7.0243,-0.0,7.4235,1245.5
+22.6141,88.3714,Chitpur,White roofs,7.4313,-0.0,6.804,1166.9
+22.6141,88.3724,Chitpur,White roofs,5.6474,-0.0,3.78,880.6
+22.6141,88.3734,Chitpur,White roofs,4.5465,0.0,3.717,600.8
+22.6141,88.3753,Cossipore,White roofs,3.8788,-0.0,2.688,897.4
+22.6141,88.3763,Greater Kolkata,White roofs,1.699,-0.0,2.0685,1083.7
+22.614,88.3772,Greater Kolkata,White roofs,4.6621,-0.0,5.796,1111.5
+22.614,88.3782,Greater Kolkata,White roofs,3.7541,0.0,2.9085,1115.6
+22.614,88.3792,Greater Kolkata,White roofs,4.8978,0.0,4.5675,1397.7
+22.614,88.3802,Greater Kolkata,White roofs,4.3191,-0.0,5.397,1072.1
+22.614,88.3811,Greater Kolkata,White roofs,4.1207,-0.0,5.04,1516.6
+22.614,88.3821,Greater Kolkata,White roofs,6.0216,-0.0,7.203,1155.0
+22.6135,88.3305,Howrah Maidan,White roofs,4.3031,-0.0,4.599,642.4
+22.6135,88.3315,Howrah Maidan,White roofs,6.0523,-0.0,4.305,358.8
+22.6135,88.3325,Bag Bazar,White roofs,9.169,-0.0,5.712,303.9
+22.6135,88.3344,Bag Bazar,White roofs,5.4189,-0.0,4.0005,277.5
+22.6135,88.3383,Bag Bazar,White roofs,4.2638,-0.0,2.436,357.2
+22.6135,88.3393,Bag Bazar,White roofs,4.8336,-0.0,2.7195,303.1
+22.6135,88.3403,Bag Bazar,White roofs,4.2247,-0.0,2.268,499.7
+22.6134,88.3412,Bag Bazar,White roofs,4.7564,-0.0,3.192,548.4
+22.6134,88.3422,Bag Bazar,White roofs,5.0382,-0.0,2.415,302.5
+22.6134,88.3432,Bag Bazar,White roofs,6.0985,-0.0,6.657,634.5
+22.6134,88.3442,Bag Bazar,White roofs,5.3202,-0.0,3.276,572.4
+22.6134,88.3451,Bag Bazar,White roofs,4.7554,0.0,2.583,456.9
+22.6134,88.35,Bag Bazar,White roofs,4.905,-0.0,5.229,412.8
+22.6134,88.351,Bag Bazar,White roofs,5.5316,0.0,5.439,368.4
+22.6134,88.3519,Bag Bazar,White roofs,4.4627,-0.0,4.4205,417.2
+22.6133,88.3529,Bag Bazar,White roofs,5.2987,-0.0,4.116,503.8
+22.6133,88.3539,Bag Bazar,White roofs,5.5499,-0.0,5.4915,527.3
+22.6133,88.3549,Bag Bazar,White roofs,6.2672,-0.0,6.3,485.8
+22.6133,88.3558,Bag Bazar,White roofs,4.3591,-0.0,6.0795,525.1
+22.6132,88.3695,Chitpur,White roofs,4.6612,-0.0,4.6725,1346.8
+22.6132,88.3704,Chitpur,White roofs,4.3193,-0.0,4.0005,1786.7
+22.6132,88.3714,Chitpur,White roofs,6.2154,-0.0,5.544,1719.1
+22.6132,88.3724,Chitpur,White roofs,4.401,0.0,5.5965,1006.5
+22.6132,88.3733,Chitpur,White roofs,3.9457,-0.0,4.3365,1159.0
+22.6132,88.3743,Chitpur,White roofs,1.4024,-0.0,1.071,554.2
+22.6132,88.3753,Cossipore,White roofs,1.004,-0.0,1.113,1116.5
+22.6132,88.3763,Greater Kolkata,White roofs,4.1052,-0.0,4.704,1636.8
+22.6131,88.3772,Greater Kolkata,White roofs,1.9582,-0.0,3.129,1142.1
+22.6131,88.3782,Greater Kolkata,White roofs,4.3503,-0.0,3.339,365.8
+22.6131,88.3792,Greater Kolkata,White roofs,5.5937,-0.0,6.804,811.6
+22.6131,88.3802,Greater Kolkata,White roofs,4.9059,-0.0,6.216,1244.5
+22.6131,88.3811,Greater Kolkata,White roofs,4.998,-0.0,6.153,976.8
+22.6131,88.3821,Paikpara,White roofs,6.0261,-0.0,7.2555,799.1
+22.6126,88.3286,Howrah Maidan,White roofs,4.8327,-0.0,4.536,492.0
+22.6126,88.3296,Howrah Maidan,White roofs,4.8202,-0.0,5.4285,625.3
+22.6126,88.3305,Howrah Maidan,White roofs,4.1985,-0.0,4.4205,503.8
+22.6126,88.3315,Howrah Maidan,White roofs,5.7327,-0.0,2.6565,556.7
+22.6126,88.3325,Howrah Maidan,White roofs,6.7769,-0.0,5.397,335.6
+22.6126,88.3344,Bag Bazar,White roofs,2.6225,-0.0,1.239,379.9
+22.6126,88.3383,Bag Bazar,White roofs,4.9609,-0.0,3.969,388.8
+22.6126,88.3403,Bag Bazar,White roofs,5.2897,-0.0,3.7485,477.1
+22.6125,88.3432,Bag Bazar,White roofs,6.0668,-0.0,4.8195,375.6
+22.6125,88.3442,Bag Bazar,White roofs,6.2163,0.0,4.053,491.3
+22.6125,88.3451,Bag Bazar,White roofs,5.9666,-0.0,5.2605,323.2
+22.6125,88.351,Bag Bazar,White roofs,4.7751,-0.0,5.061,490.1
+22.6125,88.3519,Bag Bazar,White roofs,4.6971,-0.0,5.46,634.0
+22.6124,88.3539,Bag Bazar,White roofs,5.5461,-0.0,5.2395,530.7
+22.6124,88.3549,Bag Bazar,White roofs,6.0932,-0.0,6.1635,468.8
+22.6124,88.3558,Bag Bazar,White roofs,6.0382,-0.0,6.6675,471.4
+22.6124,88.3568,Bag Bazar,White roofs,5.789,-0.0,6.7725,591.7
+22.6124,88.3578,Bag Bazar,White roofs,3.9369,-0.0,2.856,265.9
+22.6123,88.3694,Chitpur,White roofs,5.2621,0.0,5.8275,1261.2
+22.6123,88.3704,Chitpur,White roofs and trees,6.0692,0.169,9.6798,1505.6
+22.6123,88.3714,Chitpur,White roofs,7.5357,-0.0,5.775,867.1
+22.6123,88.3724,Chitpur,White roofs,3.8861,-0.0,4.0635,624.4
+22.6123,88.3733,Chitpur,White roofs,5.7426,-0.0,6.9405,1200.6
+22.6123,88.3743,Chitpur,White roofs,2.7222,0.0,1.9845,676.3
+22.6122,88.3763,Greater Kolkata,White roofs,4.0237,-0.0,5.2395,839.4
+22.6117,88.3296,Howrah Maidan,White roofs,3.7687,-0.0,2.4675,459.8
+22.6117,88.3305,Howrah Maidan,White roofs,4.924,0.0,5.061,523.8
+22.6117,88.3315,Howrah Maidan,White roofs,4.1863,-0.0,3.759,445.1
+22.6117,88.3325,Howrah Maidan,White roofs,5.4132,-0.0,5.271,454.3
+22.6117,88.3334,Bag Bazar,White roofs,6.5142,-0.0,5.481,385.9
+22.6117,88.3344,Bag Bazar,White roofs,8.007,-0.0,6.3315,431.1
+22.6117,88.3383,Bag Bazar,White roofs,3.5145,-0.0,3.3915,417.9
+22.6117,88.3393,Bag Bazar,White roofs,5.5975,0.0,5.6805,440.0
+22.6116,88.3403,Bag Bazar,White roofs,5.9669,-0.0,4.788,416.2
+22.6116,88.3412,Bag Bazar,White roofs,7.2175,-0.0,6.6045,609.4
+22.6116,88.3422,Bag Bazar,White roofs,7.4185,-0.0,5.775,391.2
+22.6116,88.3451,Bag Bazar,White roofs,5.0713,-0.0,2.8035,303.0
+22.6116,88.35,Bag Bazar,White roofs,5.5101,-0.0,5.04,340.2
+22.6116,88.351,Bag Bazar,White roofs,5.2867,-0.0,5.376,591.3
+22.6116,88.3519,Bag Bazar,White roofs,5.6904,0.0,7.392,594.5
+22.6115,88.3529,Bag Bazar,White roofs,4.717,-0.0,6.468,586.7
+22.6115,88.3539,Bag Bazar,White roofs,5.3613,0.0,4.305,430.0
+22.6115,88.3568,Bag Bazar,White roofs,5.1516,-0.0,4.389,470.8
+22.6114,88.3694,Chitpur,White roofs,5.0004,-0.0,5.439,969.2
+22.6114,88.3704,Chitpur,White roofs,4.484,-0.0,5.943,1157.4
+22.6114,88.3714,Chitpur,White roofs,5.0479,-0.0,7.371,930.9
+22.6114,88.3724,Chitpur,White roofs,3.137,0.0,3.969,690.9
+22.6114,88.3733,Chitpur,White roofs,4.0853,-0.0,3.108,852.2
+22.6114,88.3743,Chitpur,White roofs,4.7612,-0.0,5.628,1105.8
+22.6114,88.3753,Chitpur,White roofs,1.3257,-0.0,1.3755,569.3
+22.6108,88.3305,Howrah Maidan,White roofs,4.8427,-0.0,4.179,358.0
+22.6108,88.3315,Howrah Maidan,White roofs,4.9319,0.0,4.2315,469.0
+22.6108,88.3344,Bag Bazar,White roofs,4.5643,-0.0,4.095,388.9
+22.6108,88.3383,Bag Bazar,White roofs,4.1822,-0.0,3.633,384.4
+22.6108,88.3393,Bag Bazar,White roofs,5.174,-0.0,3.2445,631.8
+22.6107,88.3402,Bag Bazar,White roofs,3.85,-0.0,3.129,319.2
+22.6107,88.3412,Bag Bazar,White roofs,6.1953,-0.0,5.481,383.2
+22.6107,88.3422,Bag Bazar,White roofs,6.3906,-0.0,5.0085,514.1
+22.6107,88.3432,Bag Bazar,White roofs,3.3132,-0.0,1.617,383.1
+22.6107,88.3441,Bag Bazar,White roofs,5.121,-0.0,3.696,351.0
+22.6107,88.3451,Bag Bazar,White roofs,3.1485,-0.0,1.68,321.3
+22.6107,88.3509,Bag Bazar,White roofs,5.3182,-0.0,4.767,530.7
+22.6106,88.3519,Bag Bazar,White roofs,5.469,-0.0,6.237,641.6
+22.6106,88.3529,Bag Bazar,White roofs,6.3545,-0.0,6.804,543.1
+22.6106,88.3539,Bag Bazar,White roofs,3.918,-0.0,2.751,403.7
+22.6105,88.3685,Chitpur,White roofs,2.9336,-0.0,3.4125,429.3
+22.6105,88.3694,Chitpur,White roofs,6.0467,-0.0,7.623,631.1
+22.6105,88.3704,Chitpur,White roofs,4.1939,-0.0,4.7355,895.7
+22.6105,88.3714,Chitpur,White roofs,3.5134,-0.0,3.591,683.4
+22.6105,88.3723,Chitpur,White roofs,3.6899,-0.0,5.061,541.8
+22.6105,88.3733,Chitpur,White roofs,5.8354,-0.0,7.9275,736.8
+22.6105,88.3743,Chitpur,White roofs,6.1056,-0.0,7.707,772.4
+22.6099,88.3325,Howrah Maidan,White roofs,4.8867,-0.0,4.368,455.7
+22.6099,88.3373,Bag Bazar,White roofs,1.6775,-0.0,1.1235,278.6
+22.6098,88.3402,Bag Bazar,White roofs,5.3755,-0.0,3.591,375.4
+22.6098,88.3422,Bag Bazar,White roofs,8.0798,-0.0,8.715,520.4
+22.6098,88.3432,Bag Bazar,White roofs,4.8192,-0.0,4.452,528.6
+22.6098,88.3441,Bag Bazar,White roofs,6.3405,-0.0,3.717,267.2
+22.6098,88.3451,Bag Bazar,White roofs,4.7256,-0.0,3.171,581.2
+22.6098,88.3509,Bag Bazar,White roofs,4.3035,-0.0,4.2315,375.2
+22.6097,88.3519,Bag Bazar,White roofs,7.2785,-0.0,5.481,528.9
+22.6097,88.3539,Bag Bazar,White roofs,5.5421,-0.0,3.5805,241.4
+22.6096,88.3694,Chitpur North,White roofs,3.9901,-0.0,2.625,344.7
+22.6096,88.3704,Chitpur North,White roofs,3.2934,-0.0,3.549,988.0
+22.6096,88.3714,Chitpur North,White roofs,2.5207,-0.0,2.415,996.0
+22.6096,88.3723,Chitpur North,White roofs,4.4678,-0.0,3.0555,579.4
+22.6096,88.3733,Chitpur North,White roofs,3.1061,-0.0,1.7115,349.7
+22.6089,88.3393,Bag Bazar,White roofs,6.5379,-0.0,7.5075,447.0
+22.6089,88.3402,Bag Bazar,White roofs,5.5098,-0.0,5.061,656.4
+22.6089,88.3412,Bag Bazar,White roofs,3.6406,-0.0,4.725,522.9
+22.6089,88.3422,Bag Bazar,White roofs,5.0877,-0.0,4.977,444.7
+22.6089,88.3441,Bag Bazar,White roofs,6.3463,-0.0,5.9325,396.3
+22.6089,88.3451,Bag Bazar,White roofs,5.0598,-0.0,3.1605,448.8
+22.6089,88.3461,Bag Bazar,White roofs,5.7894,-0.0,5.4075,413.0
+22.6088,88.3509,Bag Bazar,White roofs,2.8956,-0.0,2.6355,428.4
+22.6088,88.3529,Bag Bazar,White roofs,6.625,-0.0,6.195,417.8
+22.6087,88.3694,Chitpur North,White roofs,2.9203,-0.0,1.7325,334.2
+22.6087,88.3704,Chitpur North,White roofs,0.8632,-0.0,0.7035,311.2
+22.6087,88.3714,Chitpur North,White roofs,2.2427,-0.0,1.785,422.5
+22.6081,88.3373,Bag Bazar,White roofs,4.762,-0.0,4.179,574.3
+22.6081,88.3383,Bag Bazar,White roofs,5.0292,-0.0,4.2315,310.6
+22.608,88.3402,Bag Bazar,White roofs,5.5634,-0.0,5.0925,442.8
+22.608,88.3412,Bag Bazar,White roofs,5.569,-0.0,3.927,525.9
+22.608,88.3422,Bag Bazar,White roofs,6.6331,-0.0,5.061,402.0
+22.608,88.3431,Bag Bazar,White roofs,5.9537,-0.0,6.132,423.9
+22.608,88.348,Bag Bazar,White roofs,5.6729,-0.0,4.5885,316.1
+22.6079,88.3529,Bag Bazar,White roofs,5.12,-0.0,3.423,394.7
+22.6079,88.3548,Bag Bazar,White roofs,6.6005,-0.0,6.3315,515.5
+22.6071,88.3431,Bag Bazar,White roofs,5.7379,-0.0,5.6805,544.6
+22.6071,88.349,Bag Bazar,White roofs,5.0148,-0.0,4.368,424.0
+22.607,88.3509,Bag Bazar,White roofs,4.3081,-0.0,3.801,503.7
+22.607,88.3529,Bag Bazar,White roofs,5.4145,-0.0,4.536,511.5
+22.607,88.3538,Bag Bazar,White roofs,5.1137,0.0,6.1845,581.1
+22.607,88.3548,Bag Bazar,White roofs,5.3134,0.0,5.817,581.2
+22.6069,88.3704,Chitpur North,White roofs,3.0337,-0.0,1.4595,315.2
+22.6068,88.3743,Chitpur North,White roofs,4.0545,-0.0,3.8325,370.1
+22.6068,88.3811,Paikpara,White roofs,6.3959,-0.0,6.804,392.1
+22.6061,88.3509,Bag Bazar,White roofs,4.3324,-0.0,3.381,346.5
+22.6061,88.3519,Bag Bazar,White roofs,3.2057,-0.0,2.499,412.0
+22.606,88.3713,Chitpur North,White roofs,4.9191,-0.0,4.179,386.6
+22.6059,88.3742,Chitpur North,White roofs,3.2821,-0.0,1.68,214.3
+22.6052,88.3509,Bag Bazar,White roofs,3.4964,-0.0,2.4045,512.9
+22.6051,88.3684,Chitpur North,White roofs,3.5162,-0.0,2.625,353.0
+22.605,88.383,Paikpara,White roofs,3.7153,-0.0,2.352,272.6
+22.605,88.384,Paikpara,White roofs,4.852,-0.0,5.481,454.2
+22.6044,88.348,Bag Bazar,White roofs,5.5315,-0.0,6.1005,445.8
+22.6043,88.3499,Bag Bazar,White roofs,3.3104,-0.0,4.179,538.7
+22.6043,88.3509,Bag Bazar,White roofs,3.1986,-0.0,2.436,394.9
+22.6042,88.3655,Bag Bazar,White roofs,4.3631,-0.0,4.515,478.5
+22.6042,88.3684,Chitpur North,White roofs,4.2173,-0.0,3.612,465.2
+22.6041,88.383,Ultadanga,White roofs,6.0047,0.013,6.7725,441.0
+22.6041,88.384,Ultadanga,Ponds,0.3149,0.0315,0.33,458.3
+22.6034,88.3499,Bag Bazar,White roofs,3.2136,-0.0,3.213,449.0
+22.6034,88.3518,Bag Bazar,White roofs,4.6306,-0.0,3.9165,354.9
+22.6033,88.3694,Chitpur North,White roofs,4.345,-0.0,5.4285,524.7
+22.6032,88.3723,Chitpur North,White roofs,5.7503,-0.0,5.7645,372.3
+22.6032,88.3732,Chitpur North,White roofs,5.048,-0.0,2.8245,443.2
+22.6031,88.3839,Ultadanga,White roofs,3.8777,-0.0,5.985,590.9
+22.6025,88.3509,Bag Bazar,White roofs,4.654,-0.0,5.796,542.7
+22.6024,88.3693,Chitpur North,White roofs,4.5537,-0.0,5.2395,424.1
+22.6023,88.3732,Chitpur North,White roofs,5.0121,-0.0,4.116,387.7
+22.6023,88.3742,Chitpur North,White roofs,4.8015,-0.0,5.5755,422.7
+22.6016,88.3509,Bag Bazar,White roofs,3.8091,-0.0,3.129,335.3
+22.6015,88.3693,Shyam Bazar,White roofs,4.1544,-0.0,4.872,449.9
+22.6006,88.3615,Bag Bazar,White roofs,6.1364,-0.0,7.3605,468.9
+22.6006,88.3635,Bag Bazar,White roofs,4.1314,-0.0,5.6805,600.1
+22.6006,88.3703,Shyam Bazar,White roofs,5.3416,-0.0,3.78,280.7
+22.5997,88.3606,Bag Bazar,White roofs,5.2984,-0.0,6.3525,460.3
+22.5996,88.381,Ultadanga,White roofs,2.0335,-0.0,2.205,553.6
+22.5996,88.382,Ultadanga,White roofs,1.7737,-0.0,2.0475,522.9
+22.5995,88.3829,Ultadanga,White roofs,3.7343,-0.0,4.599,452.6
+22.5988,88.3625,Bag Bazar,White roofs,4.9544,-0.0,5.271,577.0
+22.5988,88.3635,Bag Bazar,White roofs,5.856,-0.0,7.56,667.8
+22.5987,88.38,Ultadanga,White roofs,4.0873,-0.0,2.457,329.9
+22.5987,88.381,Ultadanga,White roofs,3.9813,-0.0,4.8195,488.0
+22.5979,88.3586,Shobha Bazar,White roofs,5.3481,-0.0,5.8275,407.1
+22.5979,88.3605,Shobha Bazar,White roofs,6.2385,-0.0,7.3605,482.3
+22.5979,88.3635,Bag Bazar,White roofs,5.0369,-0.0,6.2475,482.7
+22.5979,88.3664,Shyam Bazar,White roofs,3.8124,-0.0,4.3995,431.7
+22.5978,88.3712,Shyam Bazar,White roofs,4.8219,0.0,4.6515,524.4
+22.5978,88.3742,Shyam Bazar,White roofs,6.1207,-0.0,6.7725,480.4
+22.5978,88.3751,Shyam Bazar,White roofs,5.4371,-0.0,3.969,284.3
+22.5978,88.379,Ultadanga,White roofs,6.2009,-0.0,7.6125,475.9
+22.5977,88.3819,Ultadanga,White roofs,5.3427,-0.0,6.2685,568.8
+22.5977,88.3849,Ultadanga,White roofs,3.2381,-0.0,4.599,544.8
+22.5977,88.3858,Ultadanga,White roofs,4.5675,-0.0,6.699,571.8
+22.5977,88.3868,Ultadanga,White roofs,5.6748,-0.0,6.5205,480.2
+22.5971,88.3566,Shobha Bazar,White roofs,6.2095,0.0,7.9485,551.7
+22.597,88.3586,Shobha Bazar,White roofs,5.1894,-0.0,5.6595,500.0
+22.597,88.3596,Shobha Bazar,White roofs,5.62,-0.0,6.6885,502.9
+22.597,88.3635,Shobha Bazar,White roofs,5.7994,-0.0,6.9195,571.1
+22.597,88.3654,Shyam Bazar,White roofs,4.3055,-0.0,2.6355,321.4
+22.5969,88.3703,Shyam Bazar,White roofs,5.2319,-0.0,5.733,407.9
+22.5969,88.3712,Shyam Bazar,White roofs,4.9012,-0.0,4.1475,438.1
+22.5969,88.3751,Shyam Bazar,White roofs,4.95,-0.0,3.129,353.1
+22.5969,88.381,Ultadanga,White roofs,4.7449,-0.0,5.0925,419.0
+22.5968,88.3839,Ultadanga,White roofs,3.2218,-0.0,2.289,347.3
+22.5968,88.3849,Ultadanga,White roofs,4.3712,-0.0,5.4075,546.6
+22.5968,88.3858,Ultadanga,White roofs,4.1137,-0.0,5.544,542.0
+22.5962,88.3566,Shobha Bazar,White roofs,5.4279,-0.0,6.237,423.5
+22.5961,88.3654,Shobha Bazar,White roofs,4.0392,-0.0,2.709,300.0
+22.596,88.3712,Shyam Bazar,White roofs,5.8218,0.0,5.901,417.3
+22.596,88.3732,Shyam Bazar,White roofs,5.5945,-0.0,6.2685,501.6
+22.5959,88.3819,Ultadanga,White roofs,4.8038,-0.0,5.8275,442.8
+22.5959,88.3839,Ultadanga,White roofs,3.9602,-0.0,5.649,526.9
+22.5959,88.3848,Ultadanga,White roofs,4.9014,-0.0,5.964,477.7
+22.5959,88.3868,Ultadanga,White roofs,4.5754,-0.0,5.523,454.7
+22.5952,88.3586,Shobha Bazar,White roofs,4.8113,-0.0,4.641,434.0
+22.5952,88.3595,Shobha Bazar,White roofs,4.0227,-0.0,2.52,231.6
+22.5952,88.3634,Shobha Bazar,White roofs,6.0922,-0.0,7.308,467.0
+22.5952,88.3683,Shyam Bazar,White roofs,4.815,-0.0,5.5755,512.0
+22.5951,88.3732,Shyam Bazar,White roofs,5.7721,-0.0,6.9195,577.0
+22.5951,88.3751,Shyam Bazar,White roofs,5.4396,-0.0,3.8115,293.6
+22.5951,88.38,Ultadanga,White roofs,4.7625,-0.0,3.2235,256.4
+22.595,88.3809,Ultadanga,White roofs,6.4043,-0.0,5.9325,408.7
+22.595,88.3829,Ultadanga,White roofs,5.0591,-0.0,4.3155,374.1
+22.595,88.3839,Ultadanga,White roofs,4.6793,-0.0,5.733,453.4
+22.595,88.3897,Ultadanga,White roofs,5.1774,0.0,3.171,243.0
+22.5944,88.3527,Jorasanko North,White roofs,4.5527,-0.0,3.612,428.8
+22.5944,88.3537,Jorasanko North,White roofs,6.57,-0.0,5.943,488.6
+22.5944,88.3557,Jorasanko North,White roofs,5.1903,-0.0,5.901,558.7
+22.5944,88.3566,Shobha Bazar,White roofs,4.777,-0.0,5.04,537.5
+22.5943,88.3615,Shobha Bazar,White roofs,3.9375,0.0,5.2395,556.8
+22.5943,88.3625,Shobha Bazar,White roofs,5.5566,-0.0,6.5205,457.7
+22.5943,88.3634,Shobha Bazar,White roofs,5.8053,-0.0,6.237,430.6
+22.5943,88.3663,Shobha Bazar East,White roofs,5.9887,-0.0,7.1925,499.5
+22.5943,88.3683,Shobha Bazar East,White roofs,5.5958,0.0,6.3,470.2
+22.5942,88.3751,Simla,White roofs,4.7251,-0.0,3.423,423.7
+22.5942,88.3761,Simla,White roofs,4.3418,-0.0,3.78,359.6
+22.5942,88.377,Simla,White roofs,5.1066,-0.0,4.0635,322.8
+22.5942,88.378,Simla,White roofs,4.2439,-0.0,4.0005,435.7
+22.5942,88.38,Ultadanga,White roofs,2.9906,-0.0,1.6275,222.4
+22.5941,88.3858,Ultadanga,White roofs,3.7702,-0.0,3.024,383.5
+22.5941,88.3868,Ultadanga,White roofs,3.4376,-0.0,3.3075,373.4
+22.5935,88.3527,Jorasanko North,White roofs,5.1192,-0.0,4.557,571.2
+22.5935,88.3547,Jorasanko North,White roofs,4.8319,-0.0,5.5125,468.1
+22.5935,88.3556,Jorasanko North,White roofs,4.8052,-0.0,4.977,446.1
+22.5934,88.3615,Shobha Bazar,White roofs,5.8537,-0.0,6.4155,401.4
+22.5934,88.3624,Shobha Bazar,White roofs,5.1192,0.0,6.825,511.5
+22.5933,88.3683,Shobha Bazar East,White roofs,6.0974,-0.0,6.888,462.1
+22.5933,88.3712,Shobha Bazar East,White roofs,3.8621,-0.0,5.124,515.4
+22.5933,88.3731,Shyam Bazar,White roofs,4.7677,-0.0,3.3285,374.0
+22.5933,88.3751,Simla,White roofs,5.59,-0.0,6.321,473.4
+22.5932,88.3848,Ultadanga,White roofs,4.1358,-0.0,3.696,333.6
+22.5926,88.3517,Jorasanko North,White roofs,3.8743,-0.0,2.8245,393.3
+22.5926,88.3527,Jorasanko North,White roofs,6.6309,-0.0,6.6675,524.1
+22.5926,88.3537,Jorasanko North,White roofs,5.5939,-0.0,6.279,537.1
+22.5925,88.3566,Jorasanko North,White roofs,5.2745,-0.0,3.633,377.8
+22.5925,88.3644,Shobha Bazar East,White roofs,2.549,-0.0,1.575,227.0
+22.5925,88.3654,Shobha Bazar East,White roofs,5.6579,-0.0,6.3525,438.0
+22.5925,88.3673,Shobha Bazar East,White roofs,6.0433,-0.0,6.7515,485.1
+22.5924,88.3741,Simla,White roofs,5.6687,-0.0,4.872,626.5
+22.5924,88.3751,Simla,White roofs,5.6284,-0.0,4.431,407.4
+22.5924,88.3761,Simla,White roofs,5.4387,-0.0,4.935,637.7
+22.5923,88.3838,Ultadanga,White roofs,5.345,-0.0,6.237,427.9
+22.5917,88.3517,Jorasanko North,White roofs,4.5457,-0.0,5.292,579.2
+22.5917,88.3527,Jorasanko North,White roofs,7.3359,0.0,7.224,526.4
+22.5916,88.3576,Jorasanko North,White roofs,3.5914,-0.0,5.355,557.7
+22.5916,88.3595,Jorasanko North,White roofs,4.194,-0.0,4.9875,659.4
+22.5916,88.3653,Shobha Bazar East,White roofs,5.2629,-0.0,7.1715,552.9
+22.5916,88.3663,Shobha Bazar East,White roofs,6.1265,-0.0,7.497,457.6
+22.5916,88.3673,Shobha Bazar East,White roofs,4.064,-0.0,5.943,559.1
+22.5915,88.3683,Shobha Bazar East,White roofs,5.7151,-0.0,6.573,608.0
+22.5915,88.3702,Shobha Bazar East,White roofs,4.0156,0.0,4.788,440.3
+22.5914,88.3809,Simla,White roofs,5.4551,-0.0,4.683,429.8
+22.5914,88.3838,Maniktala,White roofs,6.1808,-0.0,7.287,449.3
+22.591,88.3196,Howrah Maidan,White roofs,3.8885,0.0,3.6645,470.8
+22.5908,88.3517,Jagganath Ghat,White roofs,6.0267,-0.0,4.557,281.3
+22.5908,88.3527,Jorasanko North,White roofs,5.1467,-0.0,5.943,529.8
+22.5908,88.3537,Jorasanko North,White roofs,4.6165,-0.0,6.405,536.6
+22.5907,88.3585,Jorasanko North,White roofs,3.9616,-0.0,4.851,474.0
+22.5907,88.3595,Jorasanko North,White roofs,3.8923,-0.0,3.465,461.8
+22.5907,88.3634,Shobha Bazar East,White roofs,4.4288,-0.0,3.969,355.9
+22.5907,88.3663,Shobha Bazar East,White roofs,5.5431,-0.0,6.867,457.1
+22.5906,88.3702,Shobha Bazar East,White roofs,6.2821,-0.0,6.783,485.2
+22.5906,88.3741,Simla,White roofs,4.8492,-0.0,6.636,556.3
+22.5906,88.3751,Simla,White roofs,5.723,0.0,4.725,437.4
+22.5905,88.3809,Simla,White roofs,5.7065,-0.0,5.4075,460.7
+22.5905,88.3828,Maniktala,White roofs,4.7709,-0.0,5.355,486.8
+22.5905,88.3838,Maniktala,White roofs,6.4701,-0.0,7.245,525.0
+22.5905,88.3848,Maniktala,White roofs,5.4738,-0.0,6.5205,553.6
+22.5905,88.3858,Maniktala,White roofs,4.4375,-0.0,6.216,538.1
+22.5899,88.3507,Jagganath Ghat,White roofs,1.7997,-0.0,1.0395,417.7
+22.5899,88.3527,Jagganath Ghat,White roofs,3.9081,-0.0,4.872,461.2
+22.5898,88.3556,Jorasanko North,White roofs,4.6776,-0.0,5.7645,499.6
+22.5898,88.3566,Jorasanko North,White roofs,3.938,-0.0,4.2,490.8
+22.5898,88.3585,Jorasanko North,White roofs,5.6492,-0.0,6.4995,466.5
+22.5898,88.3605,Jorasanko North,White roofs,5.7815,-0.0,5.4285,443.9
+22.5898,88.3624,Girish Park,White roofs,3.4891,-0.0,5.817,677.6
+22.5898,88.3634,Girish Park,White roofs,4.4151,-0.0,3.8115,347.3
+22.5898,88.3644,Girish Park,White roofs,5.683,-0.0,6.72,432.7
+22.5898,88.3653,Shobha Bazar East,White roofs,4.2982,-0.0,5.943,533.5
+22.5897,88.3741,Simla,White roofs,5.7737,-0.0,7.329,553.9
+22.5897,88.3751,Simla,White roofs,5.7743,-0.0,4.62,548.9
+22.5897,88.376,Simla,White roofs,5.3435,0.0,4.725,425.3
+22.5896,88.3838,Maniktala,White roofs,4.9073,-0.0,5.1555,405.8
+22.5896,88.3858,Maniktala,White roofs,5.1118,-0.0,5.7645,500.3
+22.5892,88.3196,Howrah Maidan,White roofs,5.5851,-0.0,4.599,541.2
+22.5889,88.3556,Jorasanko North,White roofs,4.4533,-0.0,4.9035,416.1
+22.5889,88.3595,Jorasanko North,White roofs,5.1268,-0.0,7.224,518.4
+22.5889,88.3644,Girish Park,White roofs,5.5758,-0.0,6.6045,448.4
+22.5888,88.3673,Shobha Bazar East,White roofs,4.6102,-0.0,4.683,416.8
+22.5888,88.3741,Simla,White roofs,4.9291,-0.0,6.0795,533.4
+22.5888,88.375,Simla,White roofs,6.8905,-0.0,4.2315,613.6
+22.5887,88.3828,Maniktala,White roofs,4.1419,-0.0,4.641,425.6
+22.5887,88.3838,Maniktala,White roofs,4.022,-0.0,3.591,391.9
+22.5887,88.3848,Maniktala,White roofs,3.9403,-0.0,3.1395,440.7
+22.5887,88.3857,Maniktala,White roofs,3.5899,-0.0,3.549,362.7
+22.5883,88.3196,Howrah Maidan,White roofs,5.5664,-0.0,4.4205,360.6
+22.588,88.3566,Jorasanko North,White roofs,4.9841,-0.0,6.5205,537.8
+22.588,88.3585,Jorasanko North,White roofs,4.3331,-0.0,4.4835,425.7
+22.588,88.3653,Girish Park,White roofs,5.2756,-0.0,5.796,432.2
+22.5879,88.3741,Simla,White roofs,5.5594,-0.0,4.725,312.0
+22.5879,88.375,Simla,White roofs,6.1249,-0.0,5.04,316.1
+22.5878,88.3818,Maniktala,White roofs,5.0931,-0.0,5.607,435.0
+22.5878,88.3838,Maniktala,White roofs,4.7502,-0.0,5.397,428.9
+22.5878,88.3857,Maniktala,White roofs,4.5419,0.0,4.2525,450.8
+22.5872,88.3527,Jagganath Ghat,White roofs,2.6141,-0.0,4.116,644.2
+22.5871,88.3585,Jorasanko North,White roofs,3.6379,-0.0,4.6515,477.7
+22.587,88.3702,Sealdah North,White roofs,3.9116,-0.0,3.843,382.1
+22.587,88.375,Simla,White roofs,4.6044,-0.0,2.6355,254.6
+22.5865,88.3196,Howrah Maidan,White roofs,6.2954,-0.0,6.72,462.7
+22.5863,88.3517,Jagganath Ghat,White roofs,4.4485,-0.0,4.347,540.5
+22.5862,88.3624,Machua Bazar North,White roofs,3.6453,-0.0,2.3205,314.6
+22.5861,88.3672,Sealdah North,White roofs,3.4902,-0.0,5.4285,570.1
+22.5861,88.375,Simla,White roofs,4.8963,-0.0,3.612,302.4
+22.586,88.3857,Maniktala,White roofs,4.1086,0.0,4.7565,448.5
+22.5854,88.3526,Jagganath Ghat,White roofs,4.1993,-0.0,3.2235,442.1
+22.5852,88.3721,Sealdah North,White roofs,4.9567,-0.0,5.019,535.6
+22.5852,88.3731,Sealdah North,White roofs,5.0466,-0.0,6.1845,459.6
+22.5852,88.375,Simla,White roofs,3.6644,-0.0,3.129,378.8
+22.5852,88.376,Simla,White roofs,4.1509,-0.0,4.473,441.7
+22.5851,88.3847,Maniktala,White roofs,5.2478,0.0,6.2685,441.5
+22.5843,88.3653,Machua Bazar North,White roofs,5.1123,-0.0,5.88,456.2
+22.5843,88.374,Sealdah North,White roofs,5.6181,-0.0,5.964,553.4
+22.5842,88.3847,Maniktala,White roofs,4.0077,-0.0,4.053,513.4
+22.5842,88.3857,Maniktala,White roofs,2.3244,-0.0,1.575,452.7
+22.5835,88.3633,Machua Bazar North,White roofs,4.9661,-0.0,5.649,487.3
+22.5834,88.3662,Machua Bazar North,White roofs,3.6315,-0.0,5.208,555.4
+22.5834,88.3672,Sealdah North,White roofs,4.6693,-0.0,6.111,514.0
+22.5834,88.374,Sealdah North,White roofs,4.2744,-0.0,3.36,475.2
+22.5834,88.375,Sealdah North,White roofs,3.7437,-0.0,2.8245,371.4
+22.5833,88.376,Circular Canal,White roofs,5.2095,-0.0,4.9035,463.3
+22.5833,88.3867,Maniktala,White roofs,6.1393,0.0,6.069,427.8
+22.5826,88.3594,Jorasanko East,White roofs,3.7,0.0,3.339,417.2
+22.5826,88.3604,Jorasanko East,White roofs,3.9488,-0.0,4.452,503.4
+22.5826,88.3614,Jorasanko East,White roofs,2.6022,-0.0,3.9795,602.9
+22.5825,88.3662,Machua Bazar,White roofs,4.3645,-0.0,4.599,408.3
+22.5825,88.3701,City College,White roofs,5.7381,-0.0,6.6675,466.3
+22.5825,88.374,City College,White roofs,4.0874,0.0,3.3075,358.9
+22.5824,88.376,Circular Canal,White roofs,4.8435,0.0,4.452,373.1
+22.5824,88.3769,Circular Canal,White roofs,5.1497,-0.0,4.557,488.5
+22.5824,88.3808,Circular Canal,White roofs,5.6252,-0.0,6.699,450.8
+22.5824,88.3867,Maniktala,White roofs,6.4589,-0.0,6.783,483.4
+22.5818,88.3487,Bara Bazar,White roofs,3.9216,-0.0,3.36,426.2
+22.5816,88.3653,Machua Bazar,White roofs,5.1353,-0.0,6.657,520.2
+22.5816,88.3672,City College,White roofs,6.1738,-0.0,7.119,484.2
+22.5814,88.3886,Maniktala,White roofs,3.3951,-0.0,3.717,434.0
+22.5809,88.3487,Bara Bazar,White roofs,1.3949,-0.0,1.008,281.4
+22.5807,88.3643,Machua Bazar,White roofs,5.1666,0.0,5.5125,522.4
+22.5807,88.374,City College,White roofs,4.2865,-0.0,3.465,300.5
+22.5805,88.3876,Circular Canal,White roofs,3.2141,-0.0,2.0475,317.6
+22.5799,88.3516,Bara Bazar,White roofs,3.4566,-0.0,2.5515,365.9
+22.5798,88.3652,Machua Bazar,White roofs,4.1158,-0.0,4.8405,442.0
+22.5798,88.3662,Machua Bazar,White roofs,4.8812,-0.0,4.599,407.0
+22.5798,88.374,City College,White roofs,4.7329,-0.0,2.8875,270.7
+22.5797,88.3788,Circular Canal,White roofs,3.973,-0.0,3.717,378.0
+22.5789,88.3623,Machua Bazar,White roofs,2.9862,-0.0,4.8195,616.2
+22.5789,88.3652,Machua Bazar,White roofs,4.2694,0.0,4.368,443.1
+22.5788,88.375,City College,White roofs,3.8896,-0.0,3.4755,343.4
+22.5781,88.3506,Bara Bazar,White roofs,3.022,-0.0,4.053,500.0
+22.5781,88.3526,Bara Bazar,White roofs,2.7928,-0.0,2.919,458.5
+22.578,88.373,Baitakkhana North,White roofs,6.1936,-0.0,7.203,471.8
+22.5779,88.374,City College,White roofs,3.8529,0.0,4.62,528.0
+22.5779,88.3779,Narkeldanga,White roofs,4.1088,-0.0,2.8875,293.4
+22.5774,88.3341,Howrah Maidan,White roofs,4.6191,0.0,3.171,446.3
+22.577,88.3778,Narkeldanga,White roofs,1.3677,-0.0,1.4595,426.6
+22.5769,88.3856,Narkeldanga,White roofs,3.636,-0.0,2.667,373.0
+22.5765,88.3321,Howrah Maidan,White roofs,3.7804,-0.0,2.6565,328.5
+22.5762,88.3701,Baitakkhana North,White roofs,3.726,0.0,2.688,340.1
+22.5761,88.3769,Narkeldanga,White roofs,5.2494,-0.0,6.3,453.0
+22.5761,88.3817,Narkeldanga,White roofs,4.9755,-0.0,3.885,334.0
+22.5753,88.3642,Bow Bazar North,White roofs,4.2763,-0.0,2.8245,403.7
+22.5747,88.3263,Howrah,White roofs,4.5699,-0.0,5.061,406.5
+22.5747,88.3273,Howrah,White roofs,4.4794,-0.0,4.9035,410.3
+22.5747,88.3302,Howrah,White roofs,7.5485,-0.0,5.859,293.6
+22.5747,88.335,Howrah Maidan,White roofs,4.8216,-0.0,3.423,322.2
+22.5745,88.3555,Tiretta Bazaar,White roofs,5.6888,-0.0,6.6885,522.7
+22.5745,88.3593,Central Avenue 2,White roofs,4.6019,-0.0,3.8955,447.1
+22.5744,88.3632,Kolkata,White roofs,3.5609,-0.0,1.869,260.9
+22.5744,88.3681,Baitakkhana North,White roofs,5.3112,-0.0,4.0845,409.0
+22.5744,88.3691,Baitakkhana North,White roofs,3.9911,-0.0,4.9245,520.7
+22.5743,88.3739,Baitakkhana North,White roofs,5.1963,-0.0,4.116,494.8
+22.5743,88.3788,Narkeldanga,White roofs,5.6621,-0.0,6.951,476.1
+22.5743,88.3807,Narkeldanga,White roofs,2.1233,-0.0,1.2285,231.6
+22.5738,88.3341,Howrah Maidan,White roofs,5.0458,-0.0,3.633,315.1
+22.5738,88.335,Howrah Maidan,White roofs,4.6571,-0.0,3.927,450.7
+22.5737,88.336,Howrah Maidan,White roofs,4.638,-0.0,6.3,559.5
+22.5736,88.3525,B. B. D. Bagh,White roofs,4.1041,-0.0,5.292,497.3
+22.5736,88.3564,Tiretta Bazaar,White roofs,4.021,-0.0,4.767,595.3
+22.5736,88.3593,Central Avenue 2,White roofs,3.332,-0.0,3.6645,412.8
+22.5735,88.3613,Central Avenue 2,White roofs,1.918,-0.0,2.9085,565.1
+22.5735,88.3671,Baitakkhana North,White roofs,4.3755,0.0,4.137,356.9
+22.5735,88.37,Baitakkhana North,White roofs,6.1822,-0.0,7.287,556.7
+22.5735,88.371,Baitakkhana North,White roofs,4.2123,-0.0,3.696,408.0
+22.5729,88.3311,Howrah,White roofs,7.9152,-0.0,6.279,371.6
+22.5729,88.334,Howrah,White roofs,2.5473,-0.0,1.953,294.9
+22.5729,88.335,Howrah,White roofs,4.8861,-0.0,4.1475,346.3
+22.5727,88.3506,B. B. D. Bagh,White roofs,2.5321,-0.0,1.7325,418.3
+22.5727,88.3545,Tiretta Bazaar,White roofs,3.7438,-0.0,5.3235,620.9
+22.5726,88.3671,Baithakkhana,White roofs,4.0147,-0.0,2.541,387.3
+22.572,88.3331,Howrah,White roofs,2.1346,-0.0,1.113,216.7
+22.5711,88.3262,Howrah,White roofs,4.8524,-0.0,4.1475,348.9
+22.5708,88.369,Baithakkhana,White roofs,4.3417,-0.0,4.809,430.2
+22.57,88.3515,B. B. D. Bagh,White roofs,3.3162,0.0,4.305,490.3
+22.5697,88.3846,Phoolbagan,White roofs,4.8329,-0.0,4.347,351.4
+22.5697,88.3865,Phoolbagan,White roofs,4.4971,-0.0,2.8245,283.8
+22.5689,88.3719,Sealdah,White roofs,5.8925,-0.0,5.544,346.5
+22.5688,88.3855,Phoolbagan,White roofs,5.3458,-0.0,4.2525,401.1
+22.5682,88.3515,B. B. D. Bagh,White roofs,3.3399,0.0,5.2395,575.4
+22.568,88.371,Sealdah,White roofs,6.072,0.0,8.0115,483.8
+22.5679,88.3846,Phoolbagan,White roofs,5.3726,-0.0,6.1005,454.9
+22.5675,88.3301,Howrah,White roofs,4.552,-0.0,5.355,466.2
+22.5671,88.3719,Sealdah,White roofs,3.9885,-0.0,4.599,430.2
+22.567,88.3855,Phoolbagan,White roofs,5.1661,-0.0,4.5045,443.4
+22.5667,88.3175,Howrah,White roofs,4.0178,-0.0,3.4965,422.6
+22.5666,88.3291,Howrah,White roofs,4.1408,0.0,2.94,337.9
+22.5666,88.3301,Howrah,White roofs,3.765,-0.0,2.583,299.6
+22.5663,88.3651,Chandni Chowk East,White roofs,3.8954,-0.0,2.7405,305.6
+22.5663,88.368,Chandni Chowk East,White roofs,6.3826,-0.0,7.6965,470.9
+22.5662,88.3777,Sealdah,White roofs,4.1312,-0.0,3.2235,289.0
+22.5658,88.3136,Howrah,White roofs,1.4057,-0.0,0.819,248.9
+22.5658,88.3184,Howrah,White roofs,3.3974,-0.0,2.625,370.1
+22.5658,88.3194,Howrah,White roofs,4.267,0.0,3.9165,450.2
+22.5657,88.3281,Howrah,White roofs,4.2189,-0.0,2.352,250.1
+22.5655,88.3515,Esplanade,White roofs,2.9768,-0.0,2.016,371.2
+22.5654,88.3641,Chandni Chowk East,White roofs,5.2921,-0.0,6.2685,466.9
+22.5653,88.37,Sealdah,White roofs,2.8902,-0.0,2.016,260.8
+22.5649,88.3135,Howrah,White roofs,3.8129,0.0,2.667,373.7
+22.5649,88.3184,Howrah,White roofs,3.6959,0.0,2.9715,411.5
+22.5648,88.3281,Howrah,White roofs,2.3908,-0.0,2.079,338.5
+22.5646,88.3554,Dharmatala,White roofs,6.0134,-0.0,5.6805,369.8
+22.5645,88.3622,Chandni Chowk,White roofs,5.6123,-0.0,6.531,435.7
+22.5643,88.3865,Phoolbagan,White roofs,4.8932,-0.0,5.04,380.5
+22.5643,88.3884,Phoolbagan,White roofs,3.8047,-0.0,4.1475,398.4
+22.5643,88.3894,Phoolbagan,White roofs,3.5284,-0.0,2.268,403.2
+22.5643,88.3904,Phoolbagan,White roofs,4.7989,-0.0,4.851,493.4
+22.564,88.3145,Howrah,White roofs,4.6182,-0.0,5.208,447.2
+22.5639,88.3213,Howrah,White roofs,2.4698,-0.0,1.617,320.0
+22.5639,88.3252,Howrah,White roofs,3.3796,-0.0,2.7405,366.6
+22.5636,88.3622,Chandni Chowk,White roofs,5.2124,-0.0,6.405,450.6
+22.5636,88.3641,Chandni Chowk East,White roofs,5.8858,-0.0,6.825,432.5
+22.563,88.3252,Howrah,White roofs,2.6446,-0.0,1.869,524.7
+22.5627,88.3583,Chandni Chowk,White roofs,3.8647,-0.0,4.515,447.5
+22.5627,88.3592,Chandni Chowk,White roofs,3.5681,-0.0,3.3285,372.9
+22.5627,88.367,Chandni Chowk East,White roofs,4.65,-0.0,5.4075,580.7
+22.5618,88.3553,Dharmatala,White roofs,4.0589,-0.0,4.9035,445.4
+22.5618,88.3573,Chandni Chowk,White roofs,4.4695,-0.0,4.9245,454.5
+22.5618,88.3592,Chandni Chowk,White roofs,5.2207,-0.0,4.683,434.2
+22.5618,88.3631,Tal Tala,White roofs,4.9657,-0.0,3.885,478.6
+22.5618,88.3641,Tal Tala,White roofs,4.4922,-0.0,3.6645,486.4
+22.5618,88.3651,Chandni Chowk East,White roofs,4.1048,-0.0,3.087,365.3
+22.5618,88.366,Chandni Chowk East,White roofs,4.4955,-0.0,3.024,318.4
+22.5617,88.367,Chandni Chowk East,White roofs,4.5012,-0.0,2.331,247.6
+22.561,88.3524,Dharmatala,White roofs,4.9631,-0.0,6.741,545.3
+22.5609,88.3553,Dharmatala,White roofs,5.7187,0.0,6.237,404.7
+22.5609,88.3563,Dharmatala,White roofs,5.8057,0.0,7.329,473.5
+22.5609,88.3573,Dharmatala,White roofs,5.4824,-0.0,6.72,466.9
+22.56,88.3563,Dharmatala,White roofs,5.8219,0.0,7.3395,485.9
+22.5592,88.3514,Dharmatala,White roofs,4.2395,0.0,5.5125,567.2
+22.5591,88.3543,Dharmatala,White roofs,3.4123,-0.0,4.032,507.9
+22.5591,88.3563,Dharmatala,White roofs,4.9225,-0.0,4.5675,424.8
+22.5591,88.3592,Tal Tala,White roofs,5.271,-0.0,5.0715,394.1
+22.559,88.366,Tal Tala,White roofs,4.548,-0.0,3.7275,430.4
+22.559,88.3689,Entali,White roofs,4.5623,0.0,3.3915,297.0
+22.5582,88.3582,Tal Tala,White roofs,4.7314,-0.0,3.717,514.4
+22.5581,88.366,Tal Tala,White roofs,3.5102,-0.0,2.835,500.1
+22.5581,88.367,Entali,White roofs,4.9012,-0.0,3.927,340.3
+22.5581,88.3699,Entali,White roofs,6.1044,-0.0,6.993,433.7
+22.5581,88.3718,Entali,White roofs,3.4753,-0.0,4.2315,449.9
+22.5573,88.3553,Dharmatala,White roofs,3.9201,-0.0,5.649,529.8
+22.5572,88.366,Entali,White roofs,4.1099,0.0,3.7275,348.1
+22.5572,88.3689,Entali,White roofs,5.718,-0.0,5.6805,374.4
+22.5572,88.3699,Entali,White roofs,5.08,-0.0,5.292,396.8
+22.5564,88.3553,Dharmatala,White roofs,3.9164,-0.0,4.767,452.3
+22.5563,88.365,Entali,White roofs,4.1914,0.0,3.528,349.8
+22.5563,88.3718,Entali,White roofs,4.2962,-0.0,5.271,470.1
+22.5563,88.3738,Tangra North,White roofs,4.6302,0.0,5.3235,420.7
+22.5563,88.3747,Tangra North,White roofs,5.6883,-0.0,6.384,427.5
+22.5563,88.3757,Tangra North,White roofs,4.632,-0.0,4.7565,375.7
+22.5555,88.3621,Tal Tala,White roofs,5.559,-0.0,6.741,490.2
+22.5554,88.364,Tal Tala,White roofs,4.6402,-0.0,4.1685,344.5
+22.5554,88.365,Entali,White roofs,2.7893,-0.0,1.596,257.7
+22.5554,88.366,Entali,White roofs,4.3911,-0.0,4.137,452.6
+22.5554,88.3679,Entali,White roofs,5.731,-0.0,6.363,464.0
+22.5554,88.3747,Tangra North,White roofs,3.7989,-0.0,3.024,388.5
+22.5554,88.3757,Tangra North,White roofs,3.6776,-0.0,2.352,315.8
+22.5545,88.3718,Entali,White roofs,3.857,-0.0,2.9925,370.6
+22.5545,88.3728,Entali,White roofs,4.0282,0.0,4.116,458.7
+22.5536,88.364,Entali,White roofs,3.5226,-0.0,2.52,291.4
+22.5536,88.3679,Entali,White roofs,4.5851,0.0,4.389,348.0
+22.5536,88.3689,Entali,White roofs,6.246,0.0,7.539,497.7
+22.5536,88.3698,Entali,White roofs,4.8097,-0.0,6.132,478.2
+22.5536,88.3708,Entali,White roofs,1.6725,-0.0,1.239,279.1
+22.5527,88.364,Entali,White roofs,3.1579,-0.0,2.6355,349.8
+22.5527,88.3659,Entali,White roofs,4.9618,-0.0,6.1845,467.9
+22.5527,88.3689,Entali,White roofs,5.942,-0.0,6.636,508.8
+22.5527,88.3718,Entali,White roofs,4.4062,0.0,3.024,365.8
+22.5527,88.3737,Entali,White roofs,4.034,-0.0,4.3365,426.4
+22.5526,88.3747,Tangra North,White roofs,4.235,-0.0,4.095,380.8
+22.5518,88.364,Ripon Street,White roofs,4.465,-0.0,5.523,553.4
+22.5518,88.3659,Beniapukur,White roofs,4.542,0.0,5.964,500.8
+22.5518,88.3737,Beniapukur,White roofs,4.0737,-0.0,4.2525,384.8
+22.5509,88.3659,Beniapukur,White roofs,4.5747,-0.0,6.3525,518.5
+22.5491,88.3678,Beniapukur,White roofs,4.4032,0.0,5.061,472.6
+22.5491,88.3698,Beniapukur,White roofs,4.7613,-0.0,5.7645,445.1
+22.5491,88.3708,Beniapukur,White roofs,3.7942,-0.0,3.192,356.9
+22.5489,88.3902,Tangra North,White roofs,4.0137,-0.0,3.927,417.8
+22.5489,88.3922,Tangra North,White roofs,4.724,-0.0,5.9955,499.9
+22.548,88.3902,Tangra North,White roofs,3.9414,0.0,4.263,452.7
+22.548,88.3912,Tangra North,White roofs,4.182,-0.0,3.717,462.6
+22.548,88.3921,Tangra North,White roofs,4.5837,-0.0,5.628,522.3
+22.5471,88.3912,Tangra North,White roofs,3.997,-0.0,4.116,475.9
+22.5462,88.3902,Tangra North,White roofs,4.1893,-0.0,3.717,352.9
+22.5462,88.3921,Tangra North,White roofs,4.3589,-0.0,5.901,561.4
+22.5462,88.3941,Tangra North,White roofs,3.8999,0.0,3.3915,461.0
+22.5453,88.3911,Tangra North,White roofs,4.284,0.0,5.9325,505.3
+22.5453,88.3921,Tangra North,White roofs,4.1082,-0.0,5.649,506.7
+22.5453,88.3941,Tangra North,White roofs,3.2751,-0.0,1.9635,286.4
+22.5449,88.3241,Watganj,White roofs,3.3955,-0.0,1.995,340.5
+22.5449,88.325,Watganj,White roofs,5.4645,-0.0,4.179,400.4
+22.5445,88.3736,Beniapukur,White roofs,3.9007,-0.0,3.675,362.9
+22.5441,88.3221,Watganj,White roofs,4.0935,-0.0,4.5885,410.0
+22.544,88.324,Watganj,White roofs,4.6107,-0.0,3.3915,311.9
+22.544,88.325,Watganj,White roofs,5.0917,-0.0,4.1475,309.1
+22.5437,88.3649,Mallick Bazaar,White roofs,3.8178,-0.0,3.507,459.2
+22.5432,88.3201,Watganj,White roofs,5.0257,-0.0,4.389,331.8
+22.5432,88.3211,Watganj,White roofs,3.7418,0.0,3.3915,497.3
+22.5431,88.3231,Watganj,White roofs,4.3173,-0.0,4.62,531.9
+22.5431,88.326,Watganj,White roofs,4.9416,-0.0,4.683,383.2
+22.5428,88.3649,Mallick Bazaar,White roofs,3.8948,-0.0,2.541,361.2
+22.5428,88.3668,Park Circus,White roofs,0.8408,0.0,0.7245,342.9
+22.5427,88.3736,Park Circus,White roofs,2.9743,-0.0,2.184,319.6
+22.5427,88.3756,Park Circus,White roofs,4.0221,-0.0,3.423,396.8
+22.5423,88.3192,Watganj,White roofs,3.8713,-0.0,2.3835,497.0
+22.5423,88.3201,Watganj,White roofs,4.483,-0.0,4.3995,673.3
+22.5423,88.3211,Watganj,White roofs,4.9001,0.0,5.6805,547.7
+22.5423,88.3221,Watganj,White roofs,5.0505,-0.0,5.9325,698.2
+22.5422,88.3231,Watganj,White roofs,5.8023,-0.0,6.6675,486.7
+22.5422,88.326,Watganj,White roofs,4.0736,-0.0,4.956,541.1
+22.5422,88.3269,Watganj,White roofs,3.6432,-0.0,3.675,425.3
+22.5419,88.3629,Mallick Bazaar,White roofs,2.9388,-0.0,2.625,339.1
+22.5419,88.3639,Mallick Bazaar,White roofs,2.4716,-0.0,2.8035,472.9
+22.5418,88.3736,Park Circus,White roofs,2.9575,0.0,3.444,497.5
+22.5418,88.3746,Park Circus,White roofs,2.6348,-0.0,3.7275,526.7
+22.5414,88.3182,Watganj,White roofs,4.3619,0.0,3.213,391.1
+22.5414,88.3192,Watganj,White roofs,3.4495,-0.0,2.0685,369.4
+22.5414,88.3201,Watganj,White roofs,4.5364,-0.0,3.927,423.7
+22.5413,88.3221,Watganj,White roofs,6.0708,-0.0,7.0035,456.1
+22.5413,88.325,Watganj,White roofs,4.4315,-0.0,5.103,505.1
+22.5413,88.326,Watganj,White roofs,2.9987,-0.0,2.4885,344.3
+22.5413,88.3279,Watganj,White roofs,6.2103,-0.0,7.917,656.8
+22.541,88.361,Mallick Bazaar,White roofs,5.0056,-0.0,3.3075,260.4
+22.541,88.3619,Kolkata,White roofs,4.4876,-0.0,3.276,434.4
+22.541,88.3639,Park Circus,White roofs,4.3842,-0.0,4.3365,526.9
+22.541,88.3658,Park Circus,White roofs,2.9581,-0.0,3.0765,455.0
+22.541,88.3668,Park Circus,White roofs,3.5159,-0.0,3.7275,484.9
+22.541,88.3678,Park Circus,White roofs,3.7989,-0.0,2.961,401.7
+22.5405,88.3182,Watganj,White roofs,3.5953,-0.0,2.751,580.9
+22.5405,88.3191,Watganj,White roofs,2.2845,0.0,1.512,489.1
+22.5405,88.3201,Watganj,White roofs,4.1617,-0.0,2.835,356.1
+22.5404,88.323,Watganj,White roofs,4.3078,-0.0,4.473,398.7
+22.5404,88.324,Watganj,White roofs,5.1117,-0.0,3.528,347.9
+22.5404,88.325,Watganj,White roofs,3.9641,-0.0,3.9795,388.3
+22.5404,88.3269,Watganj,White roofs,3.6289,-0.0,3.297,445.6
+22.5401,88.3648,Park Circus,White roofs,4.8492,-0.0,4.1685,331.8
+22.54,88.3697,Park Circus,White roofs,3.4963,0.0,2.5725,417.9
+22.54,88.3775,Park Circus,White roofs,4.8008,-0.0,4.179,367.2
+22.54,88.3785,Park Circus,White roofs,4.3144,-0.0,4.053,501.7
+22.5396,88.3172,Watganj,White roofs,3.1117,-0.0,1.848,391.8
+22.5396,88.3182,Watganj,White roofs,4.1412,-0.0,2.436,532.0
+22.5396,88.3191,Watganj,White roofs,4.6588,-0.0,4.872,543.5
+22.5395,88.324,Watganj,White roofs,4.1046,-0.0,3.9165,465.7
+22.5392,88.3639,Kolkata,White roofs,3.8207,-0.0,4.053,465.6
+22.5391,88.3707,Park Circus,White roofs,3.5118,-0.0,3.3075,372.9
+22.5391,88.3746,Park Circus,White roofs,2.2738,-0.0,1.428,400.2
+22.5391,88.3755,Park Circus,White roofs,3.0984,-0.0,2.289,375.3
+22.5391,88.3765,Park Circus,White roofs,2.9986,-0.0,2.709,364.0
+22.5391,88.3784,Park Circus,White roofs,3.7579,0.0,2.331,445.0
+22.5387,88.3191,Kidderpore,White roofs,3.7709,-0.0,4.767,667.3
+22.5387,88.3201,Kidderpore,White roofs,3.5086,-0.0,4.515,639.5
+22.5386,88.3211,Kidderpore,White roofs,3.2708,-0.0,3.717,468.5
+22.5386,88.322,Kidderpore,White roofs,3.7559,-0.0,1.9635,327.9
+22.5385,88.3434,Bhowanipore,White roofs,3.6023,-0.0,3.7485,446.2
+22.5385,88.3444,Bhowanipore,White roofs,3.8951,0.0,3.5805,428.3
+22.5382,88.3745,Park Circus,White roofs,3.7589,-0.0,3.801,397.2
+22.5381,88.3833,Park Circus,White roofs,4.1465,-0.0,3.003,448.5
+22.5381,88.3862,Kushtia,White roofs,5.0997,-0.0,4.872,437.4
+22.5379,88.3055,BNR South Colony,White roofs,1.885,-0.0,2.289,466.1
+22.5379,88.3065,BNR South Colony,White roofs,3.5635,-0.0,2.079,295.5
+22.5378,88.3172,Kidderpore,White roofs,3.3289,-0.0,3.003,418.1
+22.5378,88.3191,Kidderpore,White roofs,5.4336,-0.0,6.867,526.3
+22.5373,88.3736,Park Circus,White roofs,2.0937,-0.0,1.575,394.2
+22.5373,88.3755,Park Circus,White roofs,4.9829,-0.0,6.6675,497.3
+22.5372,88.3843,Kushtia,White roofs,4.3875,-0.0,3.7485,421.1
+22.5372,88.3852,Kushtia,White roofs,5.196,-0.0,5.985,519.9
+22.537,88.3026,BNR South Colony,White roofs,2.2639,-0.0,1.8795,336.7
+22.5368,88.3201,Kidderpore,White roofs,4.8658,-0.0,6.384,558.6
+22.5364,88.3726,Park Circus,White roofs,3.0596,-0.0,3.8955,476.5
+22.5364,88.3736,Park Circus,White roofs,3.1559,-0.0,2.331,327.8
+22.5364,88.3745,Park Circus,White roofs,3.6553,-0.0,2.541,256.7
+22.5364,88.3765,Park Circus,White roofs,3.1006,-0.0,2.856,407.9
+22.5363,88.3804,Park Circus,White roofs,5.2281,-0.0,4.6725,341.2
+22.5361,88.3035,BNR South Colony,White roofs,2.8961,-0.0,2.1315,462.1
+22.5361,88.3045,BNR South Colony,White roofs,1.6986,-0.0,1.1235,553.4
+22.5361,88.3055,BNR South Colony,White roofs,2.5395,-0.0,1.512,326.8
+22.536,88.3074,BNR South Colony,White roofs,4.2992,-0.0,3.297,370.5
+22.5358,88.3424,Bhowanipore,White roofs,6.1031,-0.0,5.8275,426.0
+22.5357,88.3463,Bhowanipore,White roofs,3.2899,-0.0,2.1315,279.1
+22.5355,88.3726,Park Circus,White roofs,3.784,-0.0,4.5885,503.9
+22.5355,88.3735,Park Circus,White roofs,3.859,-0.0,2.4675,321.9
+22.5352,88.2967,BNR South Colony,White roofs,2.8441,-0.0,2.4045,579.2
+22.5352,88.3035,BNR South Colony,White roofs,4.7149,-0.0,4.137,341.8
+22.5352,88.3045,BNR South Colony,White roofs,0.688,0.0,0.2835,311.6
+22.5352,88.3055,BNR South Colony,White roofs,4.7754,-0.0,4.2525,439.9
+22.5351,88.3084,BNR South Colony,White roofs,2.7712,-0.0,1.8165,324.6
+22.535,88.321,Kidderpore,White roofs,4.4237,-0.0,4.4835,447.4
+22.535,88.3259,Kidderpore,White roofs,1.9956,0.0,1.701,373.0
+22.5349,88.3395,Bhowanipore,White roofs,4.4246,-0.0,4.0635,424.4
+22.5348,88.3463,Bhowanipore,White roofs,4.381,-0.0,4.1475,349.3
+22.5346,88.3745,Park Circus,White roofs,4.3088,-0.0,4.1475,471.6
+22.5343,88.2958,BNR South Colony,White roofs,1.9805,-0.0,1.2075,265.1
+22.5343,88.2967,BNR South Colony,White roofs,2.4177,-0.0,3.045,537.8
+22.5343,88.3055,BNR South Colony,White roofs,4.21,-0.0,3.297,552.7
+22.5342,88.3084,BNR South Colony,White roofs,4.58,-0.0,4.284,511.7
+22.5342,88.3094,BNR South Colony,White roofs,4.5662,-0.0,4.515,376.6
+22.5342,88.3181,Kidderpore,White roofs,5.6637,-0.0,7.245,631.9
+22.5341,88.3191,Kidderpore,White roofs,4.6249,-0.0,5.985,578.3
+22.5341,88.322,Kidderpore,White roofs,3.5783,-0.0,3.3075,380.2
+22.5339,88.3473,Bhowanipore,White roofs,4.6384,-0.0,4.2315,333.2
+22.5334,88.2967,BNR South Colony,White roofs,2.9189,-0.0,4.9035,685.9
+22.5334,88.2987,BNR South Colony,White roofs,0.744,-0.0,0.4515,289.9
+22.5334,88.3026,BNR South Colony,White roofs,0.5342,-0.0,0.7035,496.9
+22.5334,88.3055,BNR South Colony,White roofs,3.7657,-0.0,3.507,564.3
+22.5333,88.3064,BNR South Colony,White roofs,4.1586,-0.0,4.221,470.4
+22.5333,88.3074,BNR South Colony,White roofs,5.8335,0.0,7.287,601.3
+22.5333,88.3084,BNR South Colony,White roofs,4.4518,-0.0,5.46,581.0
+22.5333,88.3162,Kidderpore,White roofs,0.8563,-0.0,0.441,530.9
+22.5333,88.3171,Kidderpore,White roofs,4.2418,-0.0,4.053,479.8
+22.5333,88.3181,Kidderpore,White roofs,4.4628,-0.0,3.465,397.7
+22.5332,88.3191,Kidderpore,White roofs,3.4196,-0.0,5.3445,583.5
+22.5332,88.3201,Kidderpore,White roofs,4.4761,-0.0,5.901,491.6
+22.5332,88.322,Kidderpore,White roofs,3.9096,-0.0,3.4755,520.1
+22.5332,88.3239,Kidderpore,White roofs,4.4255,-0.0,5.2605,482.0
+22.5332,88.3249,Kidderpore,White roofs,4.4601,-0.0,3.8115,330.3
+22.533,88.3463,Bhowanipore,White roofs,4.696,-0.0,3.8325,309.2
+22.5328,88.3745,Park Circus,White roofs,3.4848,-0.0,4.5675,505.2
+22.5327,88.3823,Kushtia,Ponds,0.6078,0.0606,0.814,514.3
+22.5325,88.2967,BNR South Colony,White roofs,2.1497,-0.0,2.6565,663.4
+22.5325,88.3055,BNR South Colony,White roofs,3.6883,-0.0,2.352,461.7
+22.5324,88.3064,BNR South Colony,White roofs,4.5148,-0.0,7.0035,634.6
+22.5324,88.3084,BNR South Colony,White roofs,2.875,-0.0,1.512,307.5
+22.5324,88.3093,BNR South Colony,White roofs,6.19,-0.0,6.657,432.4
+22.5324,88.3162,Kidderpore,White roofs,2.5615,-0.0,3.192,647.9
+22.5324,88.3171,Kidderpore,White roofs,4.6566,-0.0,2.6565,396.3
+22.5323,88.3181,Kidderpore,White roofs,3.7066,-0.0,1.9635,331.0
+22.5323,88.3191,Kidderpore,White roofs,4.1955,-0.0,5.6805,624.3
+22.5323,88.323,Kidderpore,White roofs,4.9075,-0.0,5.9115,523.9
+22.5323,88.3249,Kidderpore,White roofs,3.7258,-0.0,4.515,509.8
+22.5321,88.3463,Bhowanipore,White roofs,3.1273,-0.0,3.528,442.9
+22.5321,88.3521,Bhowanipore,White roofs,4.2705,-0.0,3.5595,342.0
+22.5319,88.3745,Park Circus,White roofs,4.3526,0.0,4.305,541.9
+22.5318,88.3813,Kushtia,White roofs,2.8787,0.0031,2.1525,363.6
+22.5318,88.3842,Kushtia,White roofs,4.3447,0.0105,4.011,417.0
+22.5318,88.3891,Kushtia,White roofs,5.3982,-0.0,6.804,494.9
+22.5316,88.2957,BNR South Colony,White roofs,2.3173,0.0,2.2365,427.5
+22.5316,88.2967,BNR South Colony,White roofs,1.062,-0.0,0.8085,711.5
+22.5315,88.3074,BNR South Colony,White roofs,3.0443,-0.0,1.533,518.0
+22.5315,88.3084,BNR South Colony,White roofs,6.4222,-0.0,5.9955,550.2
+22.5315,88.3093,BNR South Colony,White roofs,4.3996,-0.0,4.095,512.5
+22.5315,88.3152,Kidderpore,White roofs,6.1817,-0.0,5.607,454.9
+22.5315,88.3171,Kidderpore,White roofs,6.2749,-0.0,5.565,426.2
+22.5314,88.3181,Kidderpore,White roofs,4.6437,-0.0,3.192,315.8
+22.5314,88.32,Kidderpore,White roofs,5.5415,-0.0,6.867,456.7
+22.5314,88.321,Kidderpore,White roofs,5.9895,-0.0,6.951,432.0
+22.5314,88.3239,Kidderpore,White roofs,4.0933,-0.0,4.5885,459.1
+22.5312,88.3453,Bhowanipore,White roofs,4.0378,-0.0,5.0715,469.5
+22.5312,88.3492,Bhowanipore,White roofs,4.4664,-0.0,4.788,430.0
+22.531,88.3745,Ballygunge,White roofs,3.6691,-0.0,3.969,396.6
+22.5309,88.3823,Kushtia,White roofs,4.4808,-0.0,4.956,410.4
+22.5309,88.3832,Kushtia,White roofs,4.3263,-0.0,5.4285,486.0
+22.5309,88.3852,Kushtia,White roofs,5.0857,-0.0,4.683,468.3
+22.5309,88.3861,Kushtia,White roofs,4.7213,-0.0,4.767,378.2
+22.5308,88.391,Kushtia,White roofs,4.6848,-0.0,4.599,371.4
+22.5308,88.392,Kushtia,White roofs,2.6089,-0.0,2.1315,368.8
+22.5308,88.2918,BNR South Colony,White roofs,1.7597,-0.0,1.197,306.4
+22.5306,88.3074,BNR South Colony,White roofs,2.1864,-0.0,1.449,390.8
+22.5306,88.3171,Kidderpore,White roofs,4.7655,-0.0,4.284,344.9
+22.5305,88.3181,Kidderpore,White roofs,4.3018,-0.0,2.688,419.3
+22.53,88.3852,Kushtia,White roofs,4.7312,-0.0,5.607,553.6
+22.5298,88.2928,BNR South Colony,White roofs,2.664,-0.0,2.352,449.6
+22.5298,88.2947,BNR South Colony,White roofs,0.8676,-0.0,0.7245,397.5
+22.5298,88.2957,BNR South Colony,White roofs,1.4722,-0.0,1.092,284.7
+22.5297,88.3054,BNR South Colony,White roofs,5.2586,-0.0,4.977,420.0
+22.5297,88.3064,BNR South Colony,White roofs,5.4698,-0.0,5.691,476.2
+22.5297,88.3074,BNR South Colony,White roofs,5.4461,-0.0,3.4125,370.5
+22.5296,88.3171,Kidderpore,White roofs,5.346,-0.0,5.103,485.3
+22.5296,88.3181,Mominpur,White roofs,4.4866,-0.0,4.179,438.2
+22.5296,88.319,Mominpur,White roofs,4.4181,-0.0,4.935,571.8
+22.5296,88.32,Mominpur,White roofs,5.933,-0.0,6.9195,432.7
+22.5296,88.3229,Mominpur,White roofs,3.1951,0.0,2.079,290.3
+22.5296,88.3239,Mominpur,White roofs,3.0952,-0.0,1.764,244.9
+22.5296,88.3249,Mominpur,White roofs,3.0275,-0.0,1.9005,237.0
+22.5294,88.3502,Bhowanipore,White roofs,3.1785,-0.0,2.9925,341.9
+22.5292,88.3725,Ballygunge,White roofs,2.1602,-0.0,1.596,351.1
+22.5289,88.2947,BNR South Colony,White roofs,2.4852,0.0,1.8795,340.1
+22.5288,88.3054,BNR South Colony,White roofs,4.9902,-0.0,3.549,301.6
+22.5288,88.3074,BNR South Colony,White roofs,5.0783,-0.0,4.977,479.0
+22.5288,88.3083,BNR South Colony,White roofs,3.3718,-0.0,1.9845,303.0
+22.5288,88.3103,Mominpur,White roofs,4.6997,-0.0,4.2525,370.0
+22.5288,88.3113,Mominpur,White roofs,1.7225,-0.0,1.512,542.4
+22.5287,88.322,Mominpur,White roofs,3.2453,-0.0,2.1525,372.7
+22.5287,88.3239,Mominpur,White roofs,4.4448,-0.0,4.2525,394.4
+22.528,88.2938,BNR South Colony,White roofs,3.5963,-0.0,3.633,394.1
+22.528,88.2947,BNR South Colony,White roofs,2.0978,-0.0,1.9845,450.0
+22.528,88.2957,BNR South Colony,White roofs,2.4575,-0.0,1.911,337.6
+22.528,88.2986,BNR South Colony,White roofs,2.0669,-0.0,1.365,302.4
+22.5279,88.3093,Mominpur,White roofs,4.3811,0.0,4.683,446.9
+22.5279,88.3112,Mominpur,White roofs,2.4145,-0.0,2.94,520.1
+22.5279,88.3151,Mominpur,White roofs,1.0439,0.0,0.8925,525.7
+22.5278,88.321,Mominpur,White roofs,2.2998,-0.0,2.1315,678.4
+22.5278,88.3219,Mominpur,White roofs,3.8683,-0.0,4.2525,485.1
+22.5276,88.3462,Bhowanipore,White roofs,4.6066,-0.0,3.444,289.7
+22.5274,88.3735,Kushtia,White roofs,3.3622,-0.0,2.205,442.5
+22.5271,88.2967,BNR South Colony,White roofs,2.1147,-0.0,1.5645,398.1
+22.5271,88.2976,BNR South Colony,White roofs,4.5636,-0.0,4.1475,398.0
+22.527,88.3083,Mominpur,White roofs,3.1453,-0.0,1.743,307.9
+22.527,88.3103,Mominpur,White roofs,5.3254,-0.0,6.783,500.2
+22.527,88.3112,Mominpur,White roofs,1.4772,-0.0,1.428,498.6
+22.5269,88.3161,Mominpur,White roofs,3.4586,0.0,2.184,283.9
+22.5266,88.3521,Hazra,White roofs,4.3445,-0.0,4.032,433.2
+22.5266,88.353,Hazra,White roofs,3.0641,-0.0,3.129,469.5
+22.5265,88.3725,Ballygunge,White roofs,2.5186,-0.0,1.4805,254.1
+22.5265,88.3735,Kushtia,White roofs,4.3956,-0.0,3.213,449.1
+22.5265,88.3754,Kushtia,White roofs,4.4669,-0.0,3.003,260.7
+22.5262,88.2986,BNR South Colony,White roofs,0.8981,0.0,0.5355,317.6
+22.5262,88.3005,BNR South Colony,White roofs,0.6953,-0.0,0.4725,296.6
+22.5261,88.3054,Mominpur,White roofs,1.4075,-0.0,1.092,297.5
+22.5261,88.3083,Mominpur,White roofs,1.6644,-0.0,1.155,320.5
+22.5261,88.3112,Mominpur,White roofs,2.0242,-0.0,1.428,273.6
+22.5256,88.3735,Kushtia,White roofs,2.6592,-0.0,1.7115,358.8
+22.5253,88.3015,BNR South Colony,White roofs,2.8012,-0.0,2.1,354.0
+22.5253,88.3025,Mominpur,White roofs,2.7185,0.0,2.037,337.2
+22.5252,88.3083,Mominpur,White roofs,0.8904,-0.0,0.567,275.1
+22.5249,88.3501,Hazra,White roofs,3.7864,-0.0,2.9085,297.3
+22.5248,88.3511,Hazra,White roofs,4.1177,-0.0,3.6435,382.5
+22.5247,88.3734,Kushtia,White roofs,4.3601,-0.0,3.276,429.0
+22.5244,88.2995,BNR South Colony,White roofs,1.3057,-0.0,1.2285,446.3
+22.5244,88.3005,Mominpur,White roofs,1.6056,-0.0,1.3125,364.3
+22.5244,88.3015,Mominpur,White roofs,2.488,0.0,1.9005,357.2
+22.5243,88.3025,Mominpur,White roofs,1.7727,-0.0,1.1235,317.7
+22.5243,88.3044,Mominpur,White roofs,3.1281,-0.0,1.9635,251.9
+22.5243,88.3054,Mominpur,White roofs,4.3777,-0.0,2.6355,418.6
+22.5243,88.3093,Mominpur,White roofs,0.8633,-0.0,0.672,470.0
+22.524,88.3414,Hazra,White roofs,4.5996,-0.0,3.885,390.8
+22.524,88.3462,Hazra,White roofs,1.359,-0.0,1.0605,300.2
+22.524,88.3472,Hazra,White roofs,5.484,-0.0,4.3365,316.7
+22.5239,88.353,Hazra,White roofs,4.2322,-0.0,4.7355,459.6
+22.5239,88.3569,Hazra,White roofs,3.5338,-0.0,3.4965,442.3
+22.5239,88.3589,Ballygunge,White roofs,5.7028,-0.0,6.0795,492.2
+22.5238,88.3715,Ballygunge,White roofs,5.9377,-0.0,6.9405,475.5
+22.5235,88.3005,Mominpur,White roofs,3.3765,-0.0,2.1,445.7
+22.5234,88.3044,Mominpur,White roofs,4.1053,-0.0,4.473,457.8
+22.5234,88.3054,Mominpur,White roofs,4.0181,-0.0,3.528,338.6
+22.5234,88.3093,Mominpur,White roofs,0.6885,-0.0,0.4725,512.5
+22.5234,88.3102,Mominpur,White roofs,2.2454,-0.0,1.764,517.8
+22.5231,88.3433,Hazra,White roofs,4.4907,-0.0,5.0925,459.5
+22.523,88.353,Hazra,White roofs,3.1292,-0.0,2.247,304.3
+22.5229,88.3715,Ballygunge,White roofs,4.1221,0.0,6.279,583.5
+22.5229,88.3725,Kushtia,White roofs,1.1321,-0.0,0.8715,316.2
+22.5226,88.2995,Mominpur,White roofs,3.7238,-0.0,3.6435,483.6
+22.5225,88.3044,Mominpur,White roofs,4.3376,-0.0,2.7195,470.3
+22.5225,88.3054,Mominpur,White roofs,4.4829,-0.0,3.045,510.3
+22.5225,88.3093,Mominpur,White roofs,6.4737,-0.0,4.872,279.7
+22.5225,88.3102,Mominpur,White roofs,5.5855,0.0,4.284,493.7
+22.5225,88.3112,Mominpur,White roofs,4.4857,-0.0,4.5675,429.9
+22.5225,88.3122,Mominpur,White roofs,1.9692,-0.0,1.365,363.1
+22.5222,88.3433,Hazra,White roofs,5.2799,-0.0,5.964,420.7
+22.5222,88.3443,Hazra,White roofs,3.8532,-0.0,4.893,483.0
+22.5222,88.3462,Hazra,White roofs,4.1358,-0.0,3.759,359.0
+22.5222,88.3472,Hazra,White roofs,4.3932,-0.0,3.7485,482.3
+22.5221,88.352,Hazra,White roofs,3.4525,-0.0,3.927,436.7
+22.5221,88.353,Hazra,White roofs,4.9925,-0.0,4.3365,393.6
+22.522,88.3715,Kushtia,White roofs,3.365,-0.0,4.347,522.8
+22.522,88.3724,Kushtia,White roofs,3.528,-0.0,2.037,263.5
+22.522,88.3734,Kushtia,White roofs,4.2478,-0.0,4.3155,517.4
+22.5217,88.2995,Mominpur,White roofs,1.7058,0.0,1.26,477.8
+22.5216,88.3044,Mominpur,White roofs,5.6219,-0.0,4.3995,427.5
+22.5216,88.3054,Mominpur,White roofs,3.4704,-0.0,2.1525,309.0
+22.5216,88.3122,Mominpur,White roofs,4.8438,-0.0,5.292,432.9
+22.5215,88.3151,Mominpur,White roofs,1.1266,-0.0,0.84,389.9
+22.5213,88.3452,Hazra,White roofs,3.5705,0.0,4.4835,493.7
+22.5212,88.3598,Ballygunge,White roofs,3.9101,-0.0,3.4125,489.8
+22.5211,88.3617,Ballygunge,White roofs,4.1278,-0.0,4.767,472.1
+22.5211,88.3627,Ballygunge,White roofs,2.6103,-0.0,2.835,405.2
+22.5211,88.3637,Ballygunge,White roofs,4.1756,-0.0,4.557,422.8
+22.5211,88.3715,Kushtia,White roofs,2.8613,-0.0,2.0685,312.8
+22.521,88.3734,Kushtia,White roofs,4.3048,-0.0,3.969,356.3
+22.5208,88.2976,Mominpur,White roofs,3.0696,0.0,2.121,338.4
+22.5208,88.2995,Mominpur,White roofs,3.9085,-0.0,3.507,499.5
+22.5207,88.3034,Mominpur,White roofs,5.1412,-0.0,5.817,441.7
+22.5207,88.3044,Mominpur,White roofs,2.3344,-0.0,1.365,407.4
+22.5207,88.3112,Mominpur,White roofs,4.1508,-0.0,2.583,291.1
+22.5207,88.3122,Mominpur,White roofs,4.1355,-0.0,3.9165,406.9
+22.5206,88.3131,Mominpur,White roofs,4.1079,-0.0,3.8955,347.3
+22.5206,88.3141,Mominpur,White roofs,0.5672,-0.0,0.1155,92.0
+22.5204,88.3413,Chetla,White roofs,4.1604,-0.0,4.515,423.4
+22.5204,88.3423,Kalighat,White roofs,4.5975,-0.0,4.4205,480.5
+22.5202,88.3617,Ballygunge,White roofs,3.9695,-0.0,4.893,459.4
+22.5201,88.3734,Kushtia,White roofs,2.5889,0.0,1.932,314.7
+22.5199,88.2995,Mominpur,White roofs,3.2382,-0.0,3.4125,533.8
+22.5198,88.3034,Mominpur,White roofs,4.9877,-0.0,3.381,318.6
+22.5197,88.3141,Mominpur,White roofs,4.6024,-0.0,2.961,299.8
+22.5195,88.3471,Manoharpukur,White roofs,3.9685,-0.0,3.129,297.0
+22.5193,88.3656,Ballygunge,White roofs,3.2054,0.0,1.9005,361.1
+22.5193,88.3666,Ballygunge,White roofs,4.3256,-0.0,5.4285,457.7
+22.5192,88.3724,Kushtia,White roofs,3.9933,-0.0,3.3075,373.5
+22.519,88.2995,Mominpur,White roofs,1.2337,-0.0,0.777,372.2
+22.5189,88.3014,Mominpur,White roofs,4.8364,-0.0,4.032,355.7
+22.5189,88.3024,Mominpur,White roofs,3.6719,-0.0,2.4885,255.5
+22.5189,88.3034,Mominpur,White roofs,4.6012,-0.0,5.5755,450.2
+22.5189,88.3092,Mominpur,White roofs,4.0671,-0.0,2.709,259.9
+22.5189,88.3112,Mominpur,White roofs,3.8244,0.0,2.583,343.5
+22.5188,88.3121,Mominpur,White roofs,4.0216,-0.0,3.1395,285.8
+22.5188,88.3131,Mominpur,White roofs,3.7852,-0.0,3.3285,363.2
+22.518,88.3005,Mominpur,White roofs,3.1007,-0.0,2.037,341.0
+22.518,88.3014,Mominpur,White roofs,2.8296,-0.0,1.5435,266.1
+22.518,88.3024,Mominpur,White roofs,0.9784,-0.0,0.504,228.8
+22.518,88.3073,Mominpur,Light roads,0.8204,0.0612,0.6,401.5
+22.518,88.3112,Mominpur,White roofs,2.6797,-0.0,2.583,386.9
+22.5179,88.316,Mominpur,White roofs,1.387,-0.0,1.071,385.3
+22.5178,88.3345,Kala Bagan,White roofs,4.206,-0.0,4.809,417.4
+22.5177,88.3374,Chetla,White roofs,4.1778,0.0,3.591,332.6
+22.5177,88.3462,Kalighat,White roofs,3.4837,0.0,2.8245,383.1
+22.5176,88.352,Manoharpukur,White roofs,4.0398,-0.0,2.7405,418.3
+22.5175,88.3666,Dhakuria,White roofs,4.2424,-0.0,3.8955,370.1
+22.5171,88.3063,Mominpur,White roofs,3.9201,-0.0,3.633,440.2
+22.5171,88.3082,Mominpur,White roofs,3.2203,-0.0,1.785,279.8
+22.5171,88.3092,Mominpur,White roofs,2.1029,0.0,1.995,347.5
+22.5168,88.3413,Chetla,White roofs,3.9376,-0.0,2.793,282.1
+22.5168,88.3423,Kalighat,White roofs,3.9798,-0.0,4.389,471.8
+22.5168,88.3452,Kalighat,White roofs,4.1308,-0.0,3.339,329.5
+22.5168,88.3461,Kalighat,White roofs,4.2445,0.0,2.793,336.0
+22.5167,88.35,Kalighat,White roofs,4.0048,-0.0,3.045,285.3
+22.5162,88.3043,Mominpur,White roofs,2.3652,-0.0,1.512,308.0
+22.5162,88.3053,Mominpur,White roofs,3.7172,0.0,2.247,337.2
+22.5162,88.3063,Mominpur,White roofs,4.1472,-0.0,3.4965,344.6
+22.5162,88.3082,Mominpur,White roofs,3.4039,-0.0,2.9085,450.8
+22.5162,88.3092,Mominpur,White roofs,3.2547,0.0,2.415,360.4
+22.5159,88.3384,Chetla,White roofs,4.3732,-0.0,4.221,393.6
+22.5159,88.3413,Chetla,White roofs,3.2793,-0.0,2.604,336.2
+22.5159,88.3461,Kalighat,White roofs,3.535,-0.0,2.7405,324.7
+22.5153,88.3053,Mominpur,White roofs,3.5617,-0.0,2.7405,375.8
+22.5153,88.3063,Mominpur,White roofs,4.377,-0.0,2.8035,319.1
+22.515,88.3364,Chetla,White roofs,5.4646,0.0,4.872,337.1
+22.515,88.3374,Chetla,White roofs,5.0126,-0.0,4.1685,314.7
+22.5148,88.3685,Dhakuria,White roofs,4.5956,-0.0,5.4285,443.2
+22.5139,88.3685,Dhakuria,White roofs,5.277,-0.0,5.628,418.6
+22.5132,88.3412,Chetla,White roofs,4.6597,-0.0,4.599,406.2
+22.5132,88.3422,Chetla,White roofs,5.5294,-0.0,6.657,509.0
+22.5132,88.3451,Kalighat,White roofs,5.1111,-0.0,5.6595,553.5
+22.512,88.3714,Dhakuria,White roofs,4.1435,-0.0,4.536,403.5
+22.512,88.3733,Dhakuria,White roofs,5.2895,-0.0,7.0245,507.4
+22.5114,88.3441,Kalighat,White roofs,3.7739,-0.0,3.5595,365.2
+22.5111,88.3714,Dhakuria,White roofs,4.6311,-0.0,3.6435,334.4
+22.5094,88.3675,Dhakuria,White roofs,2.8133,-0.0,1.743,345.9
+22.5093,88.3713,Dhakuria,White roofs,4.5596,-0.0,4.053,344.6
+22.5085,88.3674,Dhakuria,White roofs,3.4392,-0.0,2.4885,371.6
+22.5084,88.3694,Dhakuria,White roofs,5.466,0.0,6.5205,523.5
+22.5084,88.3723,Dhakuria,White roofs,5.0476,0.0,5.5755,450.3
+22.5077,88.3451,Charu Market Area,White roofs,4.7191,-0.0,4.956,418.6
+22.5075,88.3694,Dhakuria,White roofs,5.0487,-0.0,5.796,454.7
+22.5075,88.3713,Dhakuria,White roofs,4.5162,-0.0,4.032,462.4
+22.5075,88.3733,Dhakuria,White roofs,4.3553,-0.0,5.292,483.6
+22.507,88.3286,New Alipore,White roofs,3.9564,-0.0,3.8325,502.5
+22.5068,88.3441,Charu Market Area,White roofs,5.3345,-0.0,6.3525,502.9
+22.5068,88.346,Charu Market Area,White roofs,4.3199,-0.0,3.843,359.4
+22.5066,88.3733,Dhakuria,White roofs,3.4393,-0.0,4.347,488.1
+22.5061,88.3256,New Alipore,White roofs,4.2416,-0.0,2.52,232.7
+22.5061,88.3276,New Alipore,White roofs,4.1076,-0.0,4.9035,480.3
+22.5061,88.3295,New Alipore,White roofs,3.2732,-0.0,2.8035,331.2
+22.5052,88.3305,New Alipore,White roofs,4.8544,-0.0,4.977,441.5
+22.505,88.3431,Charu Market Area,White roofs,4.843,-0.0,5.292,415.9
+22.505,88.3441,Charu Market Area,White roofs,4.8769,-0.0,5.628,424.3
+22.5042,88.3305,New Alipore,White roofs,3.2059,-0.0,2.352,303.7
+22.5042,88.3314,New Alipore,White roofs,3.9218,-0.0,3.591,387.2
+22.5033,88.3314,New Alipore,White roofs,3.7898,-0.0,4.137,400.6
+22.5032,88.3441,Charu Market Area,White roofs,4.7777,-0.0,4.788,432.0
+22.5032,88.345,Charu Market Area,White roofs,3.5912,-0.0,2.2365,307.2
+22.5025,88.3266,Behala,White roofs,4.3803,-0.0,4.788,473.6
+22.5023,88.345,Tollygunge,White roofs,4.972,-0.0,3.024,226.5
+22.5015,88.3295,Behala,White roofs,5.2876,-0.0,5.7435,455.0
+22.5015,88.3324,New Alipore,White roofs,5.0898,-0.0,5.0715,368.3
+22.4998,88.3265,Behala,White roofs,4.2404,-0.0,3.9165,373.1
+22.4971,88.3197,Behala,White roofs,4.7659,-0.0,5.1765,448.3

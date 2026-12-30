@@ -1,0 +1,70 @@
+{
+  "season": "March to May",
+  "passes": 20.0,
+  "passes_in_test_year": 3.0,
+  "city_surface_c": 40.098,
+  "city_feels_like_c": 36.388,
+  "hotspots": 15.0,
+  "hotspot_ha": 5572.0,
+  "hotspot_people": 1679875.0,
+  "hotspot_surface_c": 42.89,
+  "hotspots_hot_again": 0.766,
+  "biggest_hotspots": [
+    "Chandni Chowk East",
+    "Howrah Maidan",
+    "BNR South Colony"
+  ],
+  "miss_c": 1.472,
+  "explained": 0.557,
+  "miss_test_year_c": 1.405,
+  "explained_test_year": 0.561,
+  "miss_whole_day_c": 2.616,
+  "share_from_the_day": 0.7,
+  "factories_hotter_than_homes_c": 3.142,
+  "trees_cooler_than_homes_c": 5.497,
+  "drivers": {
+    "Dry or damp surface": 0.71,
+    "Buildings and roads": 0.56,
+    "Reflectivity": 0.35,
+    "Vegetation": 0.16,
+    "Other land cover": 0.04
+  },
+  "ideas": {
+    "White roofs and trees": {
+      "surface": 4.16,
+      "street": 0.31
+    },
+    "White roofs": {
+      "surface": 3.9,
+      "street": -0.0
+    },
+    "Ponds": {
+      "surface": 0.76,
+      "street": 0.09
+    },
+    "Light roads": {
+      "surface": 0.52,
+      "street": -0.03
+    },
+    "Trees": {
+      "surface": 0.26,
+      "street": 0.31
+    },
+    "Roof gardens": {
+      "surface": 0.16,
+      "street": -0.0
+    }
+  },
+  "plan_ha": 1181.0,
+  "plan_people": 633788.875,
+  "plan_cost_crore": 49.987,
+  "plan_surface_c": 4.41,
+  "plan_street_c": 0.001,
+  "plan_mix": {
+    "White roofs": 1174,
+    "White roofs and trees": 4,
+    "Ponds": 2,
+    "Light roads": 1
+  },
+  "white_roofs_only": 0.601
+}

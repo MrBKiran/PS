@@ -1,0 +1,68 @@
+{
+  "season": "March to June",
+  "passes": 16.0,
+  "passes_in_test_year": 3.0,
+  "city_surface_c": 42.472,
+  "city_feels_like_c": 37.186,
+  "hotspots": 34.0,
+  "hotspot_ha": 2119.0,
+  "hotspot_people": 327442.0,
+  "hotspot_surface_c": 44.607,
+  "hotspots_hot_again": 0.442,
+  "biggest_hotspots": [
+    "Pallavaram",
+    "Sri Nagar",
+    "Mannurpet"
+  ],
+  "miss_c": 1.919,
+  "explained": 0.3,
+  "miss_test_year_c": 1.275,
+  "explained_test_year": 0.442,
+  "miss_whole_day_c": 3.496,
+  "share_from_the_day": 0.563,
+  "factories_hotter_than_homes_c": 1.929,
+  "trees_cooler_than_homes_c": 2.867,
+  "drivers": {
+    "Dry or damp surface": 0.76,
+    "Buildings and roads": 0.25,
+    "Vegetation": 0.11,
+    "Reflectivity": 0.07,
+    "Other land cover": 0.06
+  },
+  "ideas": {
+    "White roofs": {
+      "surface": 2.66,
+      "street": -0.0
+    },
+    "White roofs and trees": {
+      "surface": 2.58,
+      "street": 0.44
+    },
+    "Ponds": {
+      "surface": 0.94,
+      "street": 0.13
+    },
+    "Trees": {
+      "surface": 0.27,
+      "street": 0.44
+    },
+    "Light roads": {
+      "surface": 0.14,
+      "street": -0.04
+    },
+    "Roof gardens": {
+      "surface": 0.07,
+      "street": -0.0
+    }
+  },
+  "plan_ha": 1128.0,
+  "plan_people": 269452.688,
+  "plan_cost_crore": 49.993,
+  "plan_surface_c": 3.888,
+  "plan_street_c": 0.0,
+  "plan_mix": {
+    "White roofs": 1126,
+    "White roofs and trees": 2
+  },
+  "white_roofs_only": 0.758
+}

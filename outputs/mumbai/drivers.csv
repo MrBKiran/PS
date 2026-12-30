@@ -1,0 +1,6 @@
+driver,in_the_city,city_and_countryside
+Buildings and roads,0.875,0.485
+Dry or damp surface,0.719,2.355
+Other land cover,0.195,1.031
+Vegetation,0.112,0.716
+Reflectivity,0.075,0.142

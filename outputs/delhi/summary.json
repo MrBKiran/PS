@@ -1,0 +1,71 @@
+{
+  "season": "April to June",
+  "passes": 22.0,
+  "passes_in_test_year": 3.0,
+  "city_surface_c": 44.98,
+  "city_feels_like_c": 40.006,
+  "hotspots": 52.0,
+  "hotspot_ha": 7683.0,
+  "hotspot_people": 1987789.0,
+  "hotspot_surface_c": 47.018,
+  "hotspots_hot_again": 0.739,
+  "biggest_hotspots": [
+    "Uttam Nagar",
+    "Nangloi Extn",
+    "Libaspur"
+  ],
+  "miss_c": 1.318,
+  "explained": 0.488,
+  "miss_test_year_c": 1.261,
+  "explained_test_year": 0.475,
+  "miss_whole_day_c": 3.609,
+  "share_from_the_day": 0.729,
+  "factories_hotter_than_homes_c": 1.78,
+  "trees_cooler_than_homes_c": 3.231,
+  "drivers": {
+    "Dry or damp surface": 0.74,
+    "Buildings and roads": 0.31,
+    "Vegetation": 0.07,
+    "Other land cover": 0.06,
+    "Reflectivity": 0.04
+  },
+  "ideas": {
+    "White roofs and trees": {
+      "surface": 1.02,
+      "street": 0.49
+    },
+    "Ponds": {
+      "surface": 0.92,
+      "street": 0.13
+    },
+    "White roofs": {
+      "surface": 0.71,
+      "street": -0.0
+    },
+    "Trees": {
+      "surface": 0.39,
+      "street": 0.49
+    },
+    "Roof gardens": {
+      "surface": 0.28,
+      "street": -0.0
+    },
+    "Light roads": {
+      "surface": -0.15,
+      "street": -0.08
+    }
+  },
+  "plan_ha": 1067.0,
+  "plan_people": 636993.0,
+  "plan_cost_crore": 49.968,
+  "plan_surface_c": 1.144,
+  "plan_street_c": 0.079,
+  "plan_mix": {
+    "White roofs": 579,
+    "Ponds": 339,
+    "White roofs and trees": 81,
+    "Trees": 63,
+    "Light roads": 5
+  },
+  "white_roofs_only": 0.374
+}

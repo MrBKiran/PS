@@ -1,0 +1,7 @@
+weather,correlation
+Air temperature,0.892
+Warmth from the sky,0.446
+Moisture in the air,0.419
+Wind,0.236
+Sunshine,0.553
+Soil moisture,-0.525

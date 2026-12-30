@@ -1,0 +1,7 @@
+idea,surface_cooling_c,physics_alone_c,best_tenth_of_cells_c,street_cooling_c,cost_crore,lakh_per_hectare,surface_c_per_10_lakh_per_ha
+White roofs and trees,4.161,1.79,5.983,0.311,545.113,9.783,4.253
+White roofs,3.901,1.682,5.726,-0.0,249.662,4.481,8.707
+Ponds,0.759,0.425,1.109,0.091,471.009,8.453,0.898
+Light roads,0.52,0.143,1.1,-0.028,119.532,2.145,2.424
+Trees,0.255,0.276,0.54,0.311,295.451,5.302,0.482
+Roof gardens,0.162,0.282,0.41,-0.0,891.648,16.002,0.101

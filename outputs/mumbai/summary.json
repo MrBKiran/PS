@@ -1,0 +1,69 @@
+{
+  "season": "March to May",
+  "passes": 28.0,
+  "passes_in_test_year": 3.0,
+  "city_surface_c": 43.705,
+  "city_feels_like_c": 36.72,
+  "hotspots": 34.0,
+  "hotspot_ha": 4021.0,
+  "hotspot_people": 1724328.0,
+  "hotspot_surface_c": 47.645,
+  "hotspots_hot_again": 0.788,
+  "biggest_hotspots": [
+    "Jarimari",
+    "Ganesh Nagar",
+    "Adarsh Nagar"
+  ],
+  "miss_c": 1.835,
+  "explained": 0.629,
+  "miss_test_year_c": 1.669,
+  "explained_test_year": 0.624,
+  "miss_whole_day_c": 1.345,
+  "share_from_the_day": 0.277,
+  "factories_hotter_than_homes_c": 1.98,
+  "trees_cooler_than_homes_c": 3.611,
+  "drivers": {
+    "Buildings and roads": 0.88,
+    "Dry or damp surface": 0.72,
+    "Other land cover": 0.2,
+    "Vegetation": 0.11,
+    "Reflectivity": 0.07
+  },
+  "ideas": {
+    "White roofs and trees": {
+      "surface": 2.64,
+      "street": 0.46
+    },
+    "White roofs": {
+      "surface": 2.41,
+      "street": -0.0
+    },
+    "Ponds": {
+      "surface": 1.0,
+      "street": 0.13
+    },
+    "Trees": {
+      "surface": 0.28,
+      "street": 0.46
+    },
+    "Light roads": {
+      "surface": 0.17,
+      "street": -0.05
+    },
+    "Roof gardens": {
+      "surface": 0.1,
+      "street": -0.0
+    }
+  },
+  "plan_ha": 899.0,
+  "plan_people": 893346.125,
+  "plan_cost_crore": 49.995,
+  "plan_surface_c": 3.641,
+  "plan_street_c": 0.003,
+  "plan_mix": {
+    "White roofs": 874,
+    "White roofs and trees": 22,
+    "Ponds": 3
+  },
+  "white_roofs_only": 0.52
+}

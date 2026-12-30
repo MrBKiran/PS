@@ -1,4 +1,5 @@
-cells_that,cells,real,model,learning_only
-became brighter,895,-0.413,-0.461,-0.212
-became much brighter,109,-1.186,-0.877,-0.519
-became greener,866,-0.168,-0.273,-0.242
+cells_that_became,cells,real,model,learning_only
+only brighter,220,-0.087,-0.383,-0.316
+only darker,248,0.26,0.315,0.254
+greener,215,-1.182,-1.26,-1.142
+less green,562,-0.465,0.236,0.196

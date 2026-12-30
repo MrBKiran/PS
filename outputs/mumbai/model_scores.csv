@@ -1,0 +1,11 @@
+exam,model,miss_everywhere_c,explained_everywhere,miss_city_c,explained_city
+new places,same everywhere,4.548,0.0,3.013,0.0
+new places,straight lines,2.273,0.75,2.197,0.468
+new places,physics only,2.61,0.671,2.288,0.423
+new places,learning only,1.821,0.84,1.841,0.626
+new places,physics + learning,1.826,0.839,1.835,0.629
+new places in 2021,same everywhere,4.352,0.0,2.72,0.0
+new places in 2021,straight lines,1.988,0.791,1.941,0.49
+new places in 2021,physics only,2.309,0.718,2.033,0.441
+new places in 2021,learning only,1.735,0.841,1.687,0.615
+new places in 2021,physics + learning,1.733,0.841,1.669,0.624

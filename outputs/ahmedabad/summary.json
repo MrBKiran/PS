@@ -1,0 +1,69 @@
+{
+  "season": "April to June",
+  "passes": 24.0,
+  "passes_in_test_year": 3.0,
+  "city_surface_c": 47.538,
+  "city_feels_like_c": 40.271,
+  "hotspots": 24.0,
+  "hotspot_ha": 1848.0,
+  "hotspot_people": 521683.0,
+  "hotspot_surface_c": 50.58,
+  "hotspots_hot_again": 0.61,
+  "biggest_hotspots": [
+    "Thakkarabapa Nagar",
+    "DaniLimda",
+    "Shastri Nagar"
+  ],
+  "miss_c": 1.424,
+  "explained": 0.616,
+  "miss_test_year_c": 1.248,
+  "explained_test_year": 0.632,
+  "miss_whole_day_c": 2.487,
+  "share_from_the_day": 0.515,
+  "factories_hotter_than_homes_c": 3.372,
+  "trees_cooler_than_homes_c": 1.765,
+  "drivers": {
+    "Dry or damp surface": 0.77,
+    "Buildings and roads": 0.7,
+    "Reflectivity": 0.19,
+    "Vegetation": 0.08,
+    "Other land cover": 0.08
+  },
+  "ideas": {
+    "White roofs": {
+      "surface": 2.41,
+      "street": -0.0
+    },
+    "White roofs and trees": {
+      "surface": 2.38,
+      "street": 0.53
+    },
+    "Ponds": {
+      "surface": 1.09,
+      "street": 0.16
+    },
+    "Trees": {
+      "surface": 0.32,
+      "street": 0.53
+    },
+    "Light roads": {
+      "surface": 0.14,
+      "street": -0.03
+    },
+    "Roof gardens": {
+      "surface": 0.13,
+      "street": -0.0
+    }
+  },
+  "plan_ha": 990.0,
+  "plan_people": 478763.5,
+  "plan_cost_crore": 49.999,
+  "plan_surface_c": 2.968,
+  "plan_street_c": 0.019,
+  "plan_mix": {
+    "White roofs": 947,
+    "White roofs and trees": 39,
+    "Ponds": 4
+  },
+  "white_roofs_only": 0.813
+}

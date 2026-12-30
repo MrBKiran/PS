@@ -1,0 +1,68 @@
+{
+  "season": "March to May",
+  "passes": 27.0,
+  "passes_in_test_year": 3.0,
+  "city_surface_c": 37.935,
+  "city_feels_like_c": 34.223,
+  "hotspots": 45.0,
+  "hotspot_ha": 3576.0,
+  "hotspot_people": 1125066.0,
+  "hotspot_surface_c": 39.719,
+  "hotspots_hot_again": 0.418,
+  "biggest_hotspots": [
+    "Srigandhanagar",
+    "Kodigehalli",
+    "Chikka Banavara"
+  ],
+  "miss_c": 1.396,
+  "explained": 0.463,
+  "miss_test_year_c": 1.33,
+  "explained_test_year": 0.419,
+  "miss_whole_day_c": 2.459,
+  "share_from_the_day": 0.692,
+  "factories_hotter_than_homes_c": 1.801,
+  "trees_cooler_than_homes_c": 3.529,
+  "drivers": {
+    "Dry or damp surface": 0.66,
+    "Buildings and roads": 0.18,
+    "Vegetation": 0.09,
+    "Reflectivity": 0.03,
+    "Other land cover": 0.01
+  },
+  "ideas": {
+    "White roofs and trees": {
+      "surface": 1.97,
+      "street": 0.63
+    },
+    "White roofs": {
+      "surface": 1.79,
+      "street": -0.0
+    },
+    "Ponds": {
+      "surface": 0.87,
+      "street": 0.14
+    },
+    "Trees": {
+      "surface": 0.34,
+      "street": 0.63
+    },
+    "Roof gardens": {
+      "surface": 0.15,
+      "street": -0.0
+    },
+    "Light roads": {
+      "surface": 0.14,
+      "street": -0.07
+    }
+  },
+  "plan_ha": 1528.0,
+  "plan_people": 727347.375,
+  "plan_cost_crore": 49.975,
+  "plan_surface_c": 1.938,
+  "plan_street_c": 0.0,
+  "plan_mix": {
+    "White roofs": 1527,
+    "Ponds": 1
+  },
+  "white_roofs_only": 0.634
+}
