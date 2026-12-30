@@ -40,18 +40,16 @@ LAND_COVER_CODES = {
     "crops": [40],
     "built": [50],
     "bare": [60],
-    "water": [80, 90],
+    "water": [0, 80, 90],   # 0 is the open sea, which WorldCover leaves blank
 }
 
 
 def worldcover_tiles(grid):
     """WorldCover comes in 3 x 3 degree tiles named after their south-west corner."""
     west, south, east, north = grid.lonlat_bounds
-    tiles = []
-    for lat in range(int(south // 3) * 3, int(north // 3) * 3 + 1, 3):
-        for lon in range(int(west // 3) * 3, int(east // 3) * 3 + 1, 3):
-            tiles.append(f"N{lat:02d}E{lon:03d}")
-    return tiles
+    return [f"N{lat:02d}E{lon:03d}"
+            for lat in range(int(south // 3) * 3, int(north // 3) * 3 + 1, 3)
+            for lon in range(int(west // 3) * 3, int(east // 3) * 3 + 1, 3)]
 
 
 def land_cover(grid):
@@ -68,18 +66,17 @@ def land_cover(grid):
 
 # ----------------------------------------------------------------- buildings
 
-def building_files(grid):
+def list_building_files(grid):
     """
-    Find which Open Buildings files cover our grid. Google lists every file and
-    its corner position in "manifest" files, one list per big region.
+    Google lists every Open Buildings file and its corner position in "manifest"
+    files, one for each big region. Returns [(url, left, bottom, right, top)].
     """
     listing = requests.get(
         "https://storage.googleapis.com/storage/v1/b/open-buildings-temporal-data/o",
         params={"prefix": "v1/manifests/", "maxResults": 1000}, timeout=60).json()
     ending = f"_EPSG_{grid.epsg}_{BUILDING_YEAR}_06_30.json"
-    left, bottom, right, top = grid.bounds
 
-    urls = []
+    files = []
     for item in listing["items"]:
         if not item["name"].endswith(ending):
             continue
@@ -88,35 +85,53 @@ def building_files(grid):
         folder = manifest["uriPrefix"].replace("gs://", "/vsicurl/https://storage.googleapis.com/")
         for source in manifest["tilesets"][0]["sources"]:
             corner, size = source["affineTransform"], source["dimensions"]
-            x0, y1 = corner["translateX"], corner["translateY"]
-            x1 = x0 + corner["scaleX"] * size["width"]
-            y0 = y1 + corner["scaleY"] * size["height"]
-            if x0 < right and x1 > left and y0 < top and y1 > bottom:
-                urls.append(folder + source["uris"][0])
-    return urls
+            left, top = corner["translateX"], corner["translateY"]
+            files.append((folder + source["uris"][0], left, top + corner["scaleY"] * size["height"],
+                          left + corner["scaleX"] * size["width"], top))
+    return only_touching(files, grid)
+
+
+def only_touching(files, grid):
+    left, bottom, right, top = grid.bounds
+    return [f for f in files if f[1] < right and f[3] > left and f[2] < top and f[4] > bottom]
+
+
+def buildings_in_part(part, files):
+    """Roof share and average roof height (m) for one small square of the city."""
+    fine = part.finer(25)  # 4 m cells, the true detail of this dataset
+    presence = np.zeros(fine.shape, dtype="float32")
+    height = np.zeros(fine.shape, dtype="float32")
+    for url, *_ in only_touching(files, part):
+        # The files are drawn at 0.5 m, so shrink=8 gives the 4 m copy.
+        for band, target in [(3, presence), (2, height)]:
+            piece = read_on_grid(url, fine, band, Resampling.nearest, shrink=8)
+            np.copyto(target, piece, where=~np.isnan(piece))
+
+    is_roof = presence > 0.5
+    roof_share = block_mean(is_roof.astype(float), 25)
+    height_sum = block_mean(np.where(is_roof, height, 0), 25)
+    average_height = np.divide(height_sum, roof_share,
+                               out=np.zeros_like(roof_share), where=roof_share > 0.01)
+    return roof_share, average_height
 
 
 def buildings(grid):
-    """Share of each cell under a roof, and the average height of those roofs (m)."""
-    fine = grid.finer(25)  # 4 m cells, the true detail of this dataset
-    presence = np.full(fine.shape, np.nan, dtype="float32")
-    height = np.full(fine.shape, np.nan, dtype="float32")
+    """
+    Share of each cell under a roof, and the average height of those roofs.
 
-    def read_both(url):
-        # The files are drawn at 0.5 m, so shrink=8 gives the 4 m copy.
-        return [read_on_grid(url, fine, band, Resampling.nearest, shrink=8) for band in (3, 2)]
+    At 4 m detail a whole city would fill the memory of a small computer, so we
+    do it in 36 smaller squares and put the results back together.
+    """
+    files = list_building_files(grid)
+    parts = grid.split(6)
+    with ThreadPoolExecutor(6) as pool:  # six downloads at a time
+        done = list(pool.map(lambda part: buildings_in_part(part, files), parts))
 
-    with ThreadPoolExecutor(4) as pool:  # four downloads at a time
-        for presence_piece, height_piece in pool.map(read_both, building_files(grid)):
-            np.copyto(presence, presence_piece, where=~np.isnan(presence_piece))
-            np.copyto(height, height_piece, where=~np.isnan(height_piece))
+    def join(which):
+        squares = [result[which] for result in done]
+        return np.block([squares[row * 6:row * 6 + 6] for row in range(6)])
 
-    is_roof = np.nan_to_num(presence) > 0.5
-    roof_share = block_mean(is_roof.astype(float), 25)
-    height_sum = block_mean(np.where(is_roof, np.nan_to_num(height), 0), 25)
-    average_height = np.divide(height_sum, roof_share,
-                               out=np.zeros_like(roof_share), where=roof_share > 0.01)
-    return {"roofs": roof_share, "building_height": average_height}
+    return {"roofs": join(0), "building_height": join(1)}
 
 
 # --------------------------------------------------- roads, factories, places

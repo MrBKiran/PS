@@ -47,9 +47,13 @@ def one_day(scene, city_layers, weather_row):
 
 
 def to_rows(maps, date):
-    """Flatten the maps of one day into table rows, leaving out cloudy cells."""
+    """
+    Flatten the maps of one day into table rows. We leave out cloudy cells, and
+    open sea with only water around it, because nobody lives there and its cool
+    surface would make every place in Mumbai or Chennai look hot.
+    """
     shape = maps["surface_temp"].shape
-    clear = np.isfinite(maps["surface_temp"])
+    clear = np.isfinite(maps["surface_temp"]) & (maps["water_nearby"] < 0.99)
     row, col = np.nonzero(clear)
     columns = {name: np.broadcast_to(values, shape)[clear] for name, values in maps.items()}
     return pd.DataFrame({"date": date, "row": row, "col": col, **columns})

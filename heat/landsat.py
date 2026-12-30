@@ -22,12 +22,13 @@ from heat.grid import read_on_grid
 
 BUCKET = "https://storage.googleapis.com/gcp-public-data-landsat"
 LISTING = "https://storage.googleapis.com/storage/v1/b/gcp-public-data-landsat/o"
+MOSTLY_CLOUD = 60   # percent of the whole 185 km wide picture
 
 
 # ------------------------------------------------------- finding the pictures
 
-def list_scenes(path_row):
-    """Names of all the best quality ("T1") pictures of one path/row in our months."""
+def list_scenes(path_row, months):
+    """Names of all the best quality ("T1") pictures of one path/row in the hot months."""
     names, page = [], None
     while True:
         answer = requests.get(LISTING, timeout=60, params={
@@ -38,16 +39,16 @@ def list_scenes(path_row):
         page = answer.get("nextPageToken")
         if page is None:
             break
-    return [name for name in names if is_wanted(name)]
+    return [name for name in names if is_wanted(name, months)]
 
 
-def is_wanted(name):
+def is_wanted(name, months):
     # A name looks like LC08_L1TP_148044_20190512_20190521_01_T1
     parts = name.split("_")
     if len(parts) != 7 or parts[6] != "T1":
         return False
     year, month = int(parts[3][:4]), int(parts[3][4:6])
-    return year in settings.YEARS and month in settings.MONTHS
+    return year in settings.YEARS and month in months
 
 
 def file_url(name, ending):
@@ -61,15 +62,18 @@ def read_details(name):
     return dict(re.findall(r'(\w+) = "?([^"\n]+)"?', text))
 
 
-def find_clear_scenes(city):
-    """List (name, details) of every picture with few clouds, oldest first."""
-    found = []
-    for path_row in city["landsat_path_rows"]:
-        for name in list_scenes(path_row):
-            details = read_details(name)
-            if 0 <= float(details["CLOUD_COVER_LAND"]) <= settings.MAX_CLOUD_PERCENT:
-                found.append((name, details))
-    return sorted(found, key=lambda item: item[1]["DATE_ACQUIRED"])
+def find_scenes(city):
+    """
+    {date: (name, details)} of every picture that is not mostly cloud, oldest first.
+    Clouds over the city itself are checked later, when we have the picture.
+    """
+    names = list_scenes(city["landsat_path_row"], city["hot_months"])
+    found = {}
+    for name in sorted(names):   # a few pictures exist twice; the newer version wins
+        details = read_details(name)
+        if 0 <= float(details["CLOUD_COVER_LAND"]) <= MOSTLY_CLOUD:
+            found[details["DATE_ACQUIRED"]] = (name, details)
+    return dict(sorted(found.items()))
 
 
 # ------------------------------------------------------ sunlight bands (2 to 7)
@@ -160,7 +164,7 @@ def cloud_mask(name, grid):
     number. We pick out the three that matter to us.
     """
     quality = read_on_grid(file_url(name, "BQA.TIF"), grid, resampling=Resampling.nearest)
-    missing = np.isnan(quality) | (quality == 1)
+    missing = np.isnan(quality) | (quality <= 1)   # 0 and 1: outside the picture
     bits = np.nan_to_num(quality).astype(int)
     cloud = (bits >> 4) & 1 == 1            # bit 4: cloud
     shadow = (bits >> 7) & 3 == 3           # bits 7-8: sure it is a cloud shadow

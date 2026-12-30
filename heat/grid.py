@@ -59,6 +59,13 @@ class Grid:
         """The same square cut into smaller cells (times=10 gives 10 m cells)."""
         return Grid(self.epsg, self.left, self.top, self.cell / times, self.size * times)
 
+    def split(self, times):
+        """Cut the square into times x times smaller squares, row by row."""
+        size = self.size // times
+        width = size * self.cell
+        return [Grid(self.epsg, self.left + col * width, self.top - row * width, self.cell, size)
+                for row in range(times) for col in range(times)]
+
     def cell_lonlat(self, row, col):
         """Longitude and latitude of the middle of a cell."""
         x = self.left + (np.asarray(col) + 0.5) * self.cell
@@ -115,22 +122,39 @@ def block_mean(fine, times):
     return blocks.mean(axis=(1, 3))
 
 
+# How finely we store each kind of number. Whole numbers take far less space than
+# decimals, so 48.3 degrees is stored as 483 with a note saying "times 0.1".
+STEPS = {
+    "surface_temp": 0.1, "feels_like": 0.01, "hotspot_score": 0.01, "hotspot_number": 1,
+    "ndvi": 0.01, "wetness": 0.005, "albedo": 0.005,
+    "building_height": 0.1,
+    "people": 0.1, "elderly": 0.1, "small_children": 0.1,
+}
+NO_DATA = -32768
+
+
 def save_layers(path, grid, layers):
     """Save a dictionary of {name: 2-D array} as one GeoTIFF with named bands."""
     os.makedirs(os.path.dirname(path), exist_ok=True)
     with rasterio.open(
-        path, "w", driver="GTiff", dtype="float32", nodata=np.nan,
+        path, "w", driver="GTiff", dtype="int16", nodata=NO_DATA,
         width=grid.size, height=grid.size, count=len(layers),
         crs=grid.crs, transform=grid.transform,
-        compress="deflate", predictor=3, zlevel=9, interleave="band",
+        compress="deflate", predictor=2, zlevel=9, interleave="band",
     ) as out:
+        steps = [STEPS.get(name, 0.001) for name in layers]
         for number, (name, values) in enumerate(layers.items(), start=1):
-            # Three decimals is more than enough and makes the files smaller.
-            out.write(np.round(values.astype("float32"), 3), number)
+            whole = np.round(np.nan_to_num(values) / steps[number - 1])
+            out.write(np.where(np.isnan(values), NO_DATA, whole).astype("int16"), number)
             out.set_band_description(number, name)
+        out.scales = steps
 
 
 def load_layers(path):
     """Read a file made by save_layers back into {name: 2-D array}."""
+    layers = {}
     with rasterio.open(path) as source:
-        return {name: source.read(i + 1) for i, name in enumerate(source.descriptions)}
+        for number, name in enumerate(source.descriptions, start=1):
+            whole = source.read(number, masked=True).astype("float32")
+            layers[name] = (whole * source.scales[number - 1]).astype("float32").filled(np.nan)
+    return layers

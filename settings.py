@@ -1,39 +1,58 @@
 """
 All the choices you may want to change live in this one file.
 
-To study another city, change CITY. To add a new one, copy an entry in CITIES
-and edit it. You can find a city's Landsat path/row on the USGS website
-(search for "Landsat path row converter").
+To add a city, copy an entry in CITIES and edit it. You can find a city's Landsat
+path/row on the USGS website (search for "Landsat path row converter").
 """
 
 # ---------------------------------------------------------------- the place
 
-CITY = "ahmedabad"
+CITY = "ahmedabad"   # the city that the steps work on; run_all.py can do them all
 
+# hot_months: the hottest months before the monsoon arrives, which differ by region.
+# airport_station: a real thermometer, used only to check the weather data.
 CITIES = {
     "ahmedabad": {
-        "name": "Ahmedabad",
-        "lat": 23.03,
-        "lon": 72.58,
-        "epsg": 32643,  # the map projection (UTM zone) that covers this city
-        "landsat_path_rows": ["148/044", "149/044"],
-        "airport_station": "426470-99999",  # used only to check the weather data
+        "name": "Ahmedabad", "lat": 23.03, "lon": 72.58,
+        "epsg": 32643,                   # the map projection (UTM zone) for this place
+        "landsat_path_row": "149/044",   # the satellite's own street address for it
+        "hot_months": [4, 5, 6],
+        "airport_station": "426470-99999",
+    },
+    "bengaluru": {
+        "name": "Bengaluru", "lat": 12.97, "lon": 77.59, "epsg": 32643,
+        "landsat_path_row": "144/051", "hot_months": [3, 4, 5],
+        "airport_station": "433025-99999",
+    },
+    "chennai": {
+        "name": "Chennai", "lat": 13.07, "lon": 80.22, "epsg": 32644,
+        "landsat_path_row": "142/051", "hot_months": [3, 4, 5, 6],
+        "airport_station": "432790-99999",
     },
     "delhi": {
-        "name": "Delhi",
-        "lat": 28.64,
-        "lon": 77.20,
-        "epsg": 32643,
-        "landsat_path_rows": ["146/040", "147/040"],
+        "name": "Delhi", "lat": 28.64, "lon": 77.20, "epsg": 32643,
+        "landsat_path_row": "146/040", "hot_months": [4, 5, 6],
         "airport_station": "421810-99999",
     },
     "hyderabad": {
-        "name": "Hyderabad",
-        "lat": 17.42,
-        "lon": 78.47,
-        "epsg": 32644,
-        "landsat_path_rows": ["144/048"],
+        "name": "Hyderabad", "lat": 17.42, "lon": 78.47, "epsg": 32644,
+        "landsat_path_row": "144/048", "hot_months": [3, 4, 5],
         "airport_station": "431280-99999",
+    },
+    "kolkata": {
+        "name": "Kolkata", "lat": 22.57, "lon": 88.36, "epsg": 32645,
+        "landsat_path_row": "138/044", "hot_months": [3, 4, 5],
+        "airport_station": "428090-99999",
+    },
+    "mumbai": {
+        "name": "Mumbai", "lat": 19.09, "lon": 72.92, "epsg": 32643,
+        "landsat_path_row": "148/047", "hot_months": [3, 4, 5],
+        "airport_station": "430030-99999",
+    },
+    "pune": {
+        "name": "Pune", "lat": 18.53, "lon": 73.86, "epsg": 32643,
+        "landsat_path_row": "147/047", "hot_months": [3, 4, 5],
+        "airport_station": "430630-99999",
     },
 }
 
@@ -42,9 +61,8 @@ CELL_SIZE_M = 100   # Landsat's heat camera cannot see anything smaller than thi
 
 # ----------------------------------------------------------------- the time
 
-YEARS = [2018, 2019, 2020, 2021]
-MONTHS = [4, 5, 6]        # April to June, the hot season before the monsoon
-MAX_CLOUD_PERCENT = 5     # skip pictures cloudier than this
+YEARS = [2016, 2017, 2018, 2019, 2020, 2021]
+CITY_MUST_BE_VISIBLE = 0.70   # skip a pass if clouds hide more of the city than this allows
 
 # The model never sees this year while it learns. We use it only as an exam.
 TEST_YEAR = 2021
@@ -60,6 +78,10 @@ ROOFS_PLANTED = 0.25          # share of roof area strong enough for a roof gard
 OPEN_GROUND_FLOODED = 0.10    # share of open ground turned into ponds
 ROADS_COATED = 0.50           # share of road surface that gets a light coating
 LIGHT_ROAD_ALBEDO = 0.30
+
+# In all eight cities together, places that really became greener cooled down about
+# half as much as the model said (see outputs/README.md). So we count half of it.
+GREENERY_COUNTS = 0.5
 
 # Rough prices in rupees per square metre treated. Please replace them with
 # quotes before using the plan for anything real.

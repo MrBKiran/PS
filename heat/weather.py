@@ -97,14 +97,14 @@ def station_weather(station, year):
 
 def compare_with_station(weather, station):
     """
-    Put ERA5 next to the airport reading closest in time (within 30 minutes).
+    Put ERA5 next to the airport reading closest in time (within 45 minutes).
     Returns a table with the average difference for each quantity.
     """
     years = pd.to_datetime(weather["time_utc"]).dt.year.unique()
     readings = pd.concat([station_weather(station, year) for year in years])
     readings = readings[~readings.index.duplicated()]
     nearest = readings.reindex(pd.to_datetime(weather["time_utc"]), method="nearest",
-                               tolerance=pd.Timedelta(minutes=30))
+                               tolerance=pd.Timedelta(minutes=45))
     rows = []
     for name in ["air_temp", "vapour", "wind"]:
         gap = weather[name].to_numpy() - nearest[name].to_numpy()
