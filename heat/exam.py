@@ -72,26 +72,35 @@ def take_exam(table):
 
 def score(guess, truth):
     """
-    typical_miss: root mean square error in degrees C
+    typical miss: root mean square error in degrees C
     explained:    R2, 1.0 is perfect and 0.0 is no better than "same everywhere"
     """
     miss = guess - truth
-    return {
-        "typical_miss_c": np.sqrt((miss**2).mean()),
-        "explained": 1 - (miss**2).sum() / ((truth - truth.mean())**2).sum(),
-    }
+    return (np.sqrt((miss**2).mean()),
+            1 - (miss**2).sum() / ((truth - truth.mean())**2).sum())
 
 
 def report_card(table, answers):
-    """Scores for every model on new places, and on new places in a new year."""
-    truth = minus_day_average(table["surface_temp"], table["date"])
-    is_test_year = table["date"].str.startswith(str(settings.TEST_YEAR))
+    """
+    Scores for every model on new places, and on new places in a new year.
+
+    Each score is worked out twice: for the whole square, and for city cells
+    only. The second is harder, because rivers and parks are easy to tell apart
+    from houses, while one street is not so easy to tell from the next.
+    """
+    test_year = table["date"].str.startswith(str(settings.TEST_YEAR))
+    in_city = table["built"] >= 0.5
     rows = []
-    for exam, chosen in [("new places", ~is_test_year),
-                         (f"new places in {settings.TEST_YEAR}", is_test_year)]:
+    for exam, chosen in [("new places", ~test_year),
+                         (f"new places in {settings.TEST_YEAR}", test_year)]:
         for name in answers.columns.drop("full temperature"):
-            rows.append({"exam": exam, "model": name,
-                         **score(answers.loc[chosen, name], truth[chosen])})
+            row = {"exam": exam, "model": name}
+            for area, cells in [("everywhere", chosen), ("city", chosen & in_city)]:
+                dates = table.loc[cells, "date"]
+                guess = minus_day_average(answers.loc[cells, name], dates)
+                truth = minus_day_average(table.loc[cells, "surface_temp"], dates)
+                row[f"miss_{area}_c"], row[f"explained_{area}"] = score(guess, truth)
+            rows.append(row)
     return pd.DataFrame(rows)
 
 
@@ -110,34 +119,36 @@ def day_exam(table):
     return np.sqrt(np.mean(np.square(misses))), np.sqrt(np.mean(np.square(plain_misses)))
 
 
-def places_that_changed(table, answers, first_year, last_year):
+def places_that_changed(table, answers):
     """
     The best test for a cooling plan: real changes.
 
-    Between two years some roofs were painted or replaced and some plots were
-    planted. Did those places cool down as much as the model says? Every change
-    is measured against the average city cell over the same time.
+    Between the first two years and the last two years some roofs were painted or
+    replaced, and some plots were planted or built on. Did those places cool down or
+    heat up as much as the model says? Every change is measured against the average
+    city cell over the same time, so a hot or mild year does not matter.
+
+    A field that dries out also gets brighter, and then it heats up. To see what
+    brightness does by itself, "only brighter" and "only darker" leave out cells
+    whose greenness or wetness changed as well.
     """
-    city = table["built"] >= 0.7
-    info = pd.DataFrame({
-        "row": table["row"], "col": table["col"], "year": table["date"].str[:4],
-        "albedo": table["albedo"],
-        "ndvi": table["ndvi"],
-        "real": minus_day_average(table["surface_temp"], table["date"]),
-        "model": answers["physics + learning"],
-        "learning_only": answers["learning only"],
-    })[city]
-    names = ["albedo", "ndvi", "real", "model", "learning_only"]
-    yearly = info.groupby(["row", "col", "year"])[names].mean().unstack("year")
-    change = pd.DataFrame({
-        name: yearly[name][str(last_year)] - yearly[name][str(first_year)] for name in names
-    }).dropna()
+    names = ["albedo", "ndvi", "wetness", "real", "model", "learning_only"]
+    info = table[["row", "col", "albedo", "ndvi", "wetness"]].assign(
+        year=table["date"].str[:4].astype(int),
+        real=minus_day_average(table["surface_temp"], table["date"]),
+        model=answers["physics + learning"], learning_only=answers["learning only"],
+    )[table["built"] >= 0.7]
+    before = info[info["year"].isin(settings.YEARS[:2])].groupby(["row", "col"])[names].mean()
+    after = info[info["year"].isin(settings.YEARS[-2:])].groupby(["row", "col"])[names].mean()
+    change = (after - before).dropna()
     change -= change.mean()
 
+    same_otherwise = (change["ndvi"].abs() < 0.03) & (change["wetness"].abs() < 0.03)
     rows = []
-    for kind, chosen in [("became brighter", change["albedo"] > 0.02),
-                         ("became much brighter", change["albedo"] > 0.04),
-                         ("became greener", change["ndvi"] > 0.04)]:
-        rows.append({"cells_that": kind, "cells": int(chosen.sum()),
+    for kind, chosen in [("only brighter", (change["albedo"] > 0.02) & same_otherwise),
+                         ("only darker", (change["albedo"] < -0.02) & same_otherwise),
+                         ("greener", change["ndvi"] > 0.05),
+                         ("less green", change["ndvi"] < -0.05)]:
+        rows.append({"cells_that_became": kind, "cells": int(chosen.sum()),
                      **change.loc[chosen, ["real", "model", "learning_only"]].mean()})
     return pd.DataFrame(rows)
