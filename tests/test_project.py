@@ -14,6 +14,7 @@ import pytest
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
+import settings
 from heat import cooling, heat_stress, hotspots, landsat, physics, plan
 from heat.model import HeatModel
 from heat.table import FEATURES, WEATHER
@@ -96,6 +97,26 @@ def test_planting_trees_only_uses_open_ground():
     after, share = cooling.plant_trees(cells)
     assert share[0, 0] > 0 and share[0, 1] == 0          # the second cell is already full
     assert (after["trees"] + after["roofs"] + after["roads"])[0, 0] <= 1
+
+
+def test_only_part_of_the_greenery_effect_is_counted(monkeypatch):
+    # A made-up model: 1 degree cooler per 0.1 NDVI and 1 degree cooler per 0.1 albedo.
+    def model(table):
+        return 50 - 10 * table["ndvi"] - 10 * table["albedo"]
+    columns = {**one_cell(), **{name: 0.1 for name in FEATURES}, "era5_surface_temp": 43.0}
+    before = {name: np.full((2, 2), value) for name, value in columns.items()}
+    greener = dict(before, ndvi=before["ndvi"] + 0.1)
+    brighter = dict(before, albedo=before["albedo"] + 0.1)
+    monkeypatch.setattr("settings.GREENERY_COUNTS", 0.5)
+    assert cooling.cooler_by(model, before, greener) == pytest.approx(-0.5)
+    assert cooling.cooler_by(model, before, brighter) == pytest.approx(-1.0)
+
+
+def test_every_city_has_all_its_settings():
+    needed = {"name", "lat", "lon", "epsg", "landsat_path_row", "hot_months", "airport_station"}
+    for city in settings.CITIES.values():
+        assert set(city) == needed
+        assert city["epsg"] == 32601 + int((city["lon"] + 180) // 6)   # the right UTM zone
 
 
 def test_plan_stays_in_budget_and_beats_a_simple_rule():

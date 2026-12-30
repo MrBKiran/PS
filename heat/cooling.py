@@ -8,8 +8,8 @@ The recipe is always the same:
     3. Ask the heat model for the temperature before and after.
 
 The change in step 2 uses what the satellite already sees in this very city. For
-example, a new patch of trees becomes as green and as damp as Ahmedabad's
-existing groves are in the hot season, not as a forest in a textbook.
+example, a new patch of trees becomes as green and as damp as the city's own
+groves are in the hot season, not as a forest in a textbook.
 """
 
 import numpy as np
@@ -99,6 +99,9 @@ IDEAS = {
 # These change the roof, not the street. Someone walking by does not feel them.
 UP_ON_THE_ROOF = [paint_roofs, plant_roofs]
 
+# How the satellite recognises plants and damp ground.
+GREEN_AND_DAMP = ["ndvi", "wetness", "trees", "green_nearby"]
+
 
 # ----------------------------------------------------------- before and after
 
@@ -122,17 +125,32 @@ def apply(actions, cells):
     return changed, cost
 
 
+def cooler_by(predict, before, after):
+    """
+    Change in degrees C (negative means cooler). predict turns a table into temperatures.
+
+    Our own test shows that the predictions are too hopeful about greenery: places that
+    really became greener cooled down only about half as much as predicted. So we work out
+    which part of the change comes from greenery and count just a share of that part.
+    """
+    def difference(changed):
+        return (predict(as_table(changed)) - predict(as_table(before))).to_numpy()
+
+    as_dry_as_before = dict(after, **{name: before[name] for name in GREEN_AND_DAMP})
+    without_greenery = difference(as_dry_as_before)
+    greenery = difference(after) - without_greenery
+    change = without_greenery + settings.GREENERY_COUNTS * greenery
+    return change.reshape(before["albedo"].shape)
+
+
 def surface_change(model, before, after):
-    """Change in surface temperature in degrees C (negative means cooler)."""
-    difference = model.raw(as_table(after)) - model.raw(as_table(before))
-    return difference.to_numpy().reshape(before["albedo"].shape)
+    """Change in surface temperature according to our model."""
+    return cooler_by(model.raw, before, after)
 
 
 def physics_change(model, before, after):
     """The same question to the physics formula alone, as a second opinion."""
-    difference = (physics.predict(as_table(after), model.physics_numbers)
-                  - physics.predict(as_table(before), model.physics_numbers))
-    return difference.to_numpy().reshape(before["albedo"].shape)
+    return cooler_by(lambda cells: physics.predict(cells, model.physics_numbers), before, after)
 
 
 def street_change(model, before, actions):
