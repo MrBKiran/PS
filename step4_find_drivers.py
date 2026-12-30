@@ -97,7 +97,7 @@ def main():
     maps.bar_chart(
         land["land"], land["degrees"], f"Which land in {name} is hot?",
         "Degrees above or below the average of the whole square (°C)",
-        "Measured by Landsat 8 on 28 clear mornings. Only cells that are more than 90 % one kind of land.",
+        files.season_note(weather) + " Only cells that are more than 90 % one kind of land.",
         files.output_path("4_heat_by_land.png"),
         colour=[maps.ORANGE if d > 0 else maps.BLUE for d in land["degrees"]])
 
@@ -124,6 +124,12 @@ def main():
     links.round(3).to_csv(files.output_path("weather_links.csv"), index=False)
     print(f"\n3. {days_against_places(table):.0%} of the ups and downs come from the day, "
           "the rest from the place.")
+    degrees = land.set_index("land")["degrees"]
+    files.remember(
+        share_from_the_day=days_against_places(table),
+        factories_hotter_than_homes_c=degrees["Built up, factories"] - degrees["Built up, homes and shops"],
+        trees_cooler_than_homes_c=degrees["Built up, homes and shops"] - degrees["Trees"],
+        drivers={row.driver: round(row.in_the_city, 2) for row in drivers.itertuples()})
     print(f"   Link between the weather and the city's temperature over {days} days "
           f"(closer to 1 or -1 is stronger, below {1.96 / np.sqrt(days):.2f} can be luck):")
     print(links.sort_values("correlation").round(2).to_string(index=False))

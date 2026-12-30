@@ -9,6 +9,7 @@ Makes the heat maps and the list of hotspots.
 import numpy as np
 import pandas as pd
 
+import settings
 from heat import files, heat_stress, hotspots, maps
 from heat.grid import make_grid, save_layers
 from heat.table import one_day
@@ -44,7 +45,9 @@ def years_agree(surface, feels, dates, inside):
 def main():
     city, grid = files.city(), make_grid(files.city())
     layers, scenes = files.load_city_layers(), files.load_scenes()
-    weather = files.load_weather().set_index("date")
+    weather = files.load_weather()
+    when = files.season_note(weather)
+    weather = weather.set_index("date")
     places = pd.read_csv(files.data_path("places.csv"))
     inside = hotspots.city_cells(layers)
 
@@ -59,8 +62,6 @@ def main():
         "hotspot_score": score, "hotspot_number": groups,
     })
 
-    when = f"Average of {len(scenes)} clear mornings, April to June, " \
-           f"{min(scenes)[:4]} to {max(scenes)[:4]}, about 11 AM."
     figure, axes = maps.new_map(f"How hot {city['name']} gets", when +
                                 " Surface temperature from Landsat 8. Weather from ERA5.", panels=2)
     maps.draw_values(axes[0], grid, surface, maps.HEAT, "Surface temperature (°C)",
@@ -80,6 +81,14 @@ def main():
     maps.save(figure, files.output_path("2_hotspots.png"))
 
     again, last_year = years_agree(every_surface, every_feels, list(scenes), inside)
+    files.remember(
+        season=files.hot_season(), passes=len(scenes),
+        passes_in_test_year=sum(date.startswith(str(settings.TEST_YEAR)) for date in scenes),
+        city_surface_c=np.nanmean(surface[inside]), city_feels_like_c=np.nanmean(feels[inside]),
+        hotspots=len(table), hotspot_ha=table["area_ha"].sum(), hotspot_people=table["people"].sum(),
+        hotspot_surface_c=np.nanmean(surface[groups > 0]), hotspots_hot_again=again,
+        biggest_hotspots=list(dict.fromkeys(table["near"]))[:3])
+
     print(f"\nCity average: the ground is {np.nanmean(surface[inside]):.1f} C and it feels like "
           f"{np.nanmean(feels[inside]):.1f} C "
           f"({heat_stress.class_name(np.nanmean(feels[inside]))} heat stress).")

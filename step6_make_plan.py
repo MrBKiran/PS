@@ -140,6 +140,11 @@ def main():
         surface_cooling_c=("surface_cooling_c", "mean"), street_cooling_c=("street_cooling_c", "mean"))
     by_idea.round(3).to_csv(files.output_path("plan_summary.csv"))
     print(by_idea.round(2).to_string())
+    files.remember(
+        plan_ha=treated.sum(), plan_people=table["people"].sum(), plan_cost_crore=cost_map.sum() / CRORE,
+        plan_surface_c=-surface[treated].mean(), plan_street_c=-street[treated].mean(),
+        plan_mix={name: int(count) for name, count in table["do"].value_counts().items()},
+        white_roofs_only=plan.total(benefits, rules["White roofs, hottest cells first"]) / best)
     by_place = table.groupby(["near", "do"]).agg(
         hectares=("do", "size"), people=("people", "sum"), surface_cooling_c=("surface_cooling_c", "mean"),
         cost_lakh=("cost_lakh", "sum")).sort_values("people", ascending=False).head(10)

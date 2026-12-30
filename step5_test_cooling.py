@@ -49,11 +49,14 @@ def main():
     print(f"If each idea were used in all {hotspots.sum():,} hectares of hotspots:\n")
     print(table.round(2).to_string(index=False))
 
+    files.remember(ideas={row.idea: {"surface": round(row.surface_cooling_c, 2),
+                                     "street": round(row.street_cooling_c, 2)}
+                          for row in table.itertuples()})
     maps.bar_pairs(
         table["idea"], table["surface_cooling_c"], table["street_cooling_c"],
         ["Surface seen from above", "Felt by a person in the street"],
         f"Cooling in {city['name']}'s hotspots, by idea", "Degrees cooler (°C)",
-        "Average over all hotspot cells on a typical hot-season morning, about 11 AM. "
+        "Average over all hotspot cells on a typical hot-season morning. "
         "Model estimates, not measurements.",
         files.output_path("6_cooling_ideas.png"))
 

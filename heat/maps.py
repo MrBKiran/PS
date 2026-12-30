@@ -27,7 +27,7 @@ plt.rcParams.update({
     "xtick.color": SOFT_INK, "ytick.color": SOFT_INK, "axes.edgecolor": "#c2c2c2",
     "axes.titlesize": 12, "axes.titleweight": "bold", "axes.titlelocation": "left",
     "axes.spines.top": False, "axes.spines.right": False,
-    "figure.facecolor": "white", "savefig.dpi": 150, "savefig.bbox": "tight",
+    "figure.facecolor": "white", "savefig.dpi": 120, "savefig.bbox": "tight",
 })
 
 

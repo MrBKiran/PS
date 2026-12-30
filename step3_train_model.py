@@ -28,9 +28,9 @@ def draw_guess_and_truth(table, answers, path):
     truth = minus_day_average(table["surface_temp"], table["date"])[test]
     guess = answers.loc[test, "physics + learning"]
     figure, axis = maps.plt.subplots(figsize=(6.4, 6))
-    picture = axis.hexbin(truth, guess, gridsize=70, extent=(-18, 12, -18, 12), mincnt=1,
+    picture = axis.hexbin(truth, guess, gridsize=70, extent=(-20, 15, -20, 15), mincnt=1,
                           cmap=maps.COOL, bins="log")
-    axis.plot([-18, 12], [-18, 12], color=maps.SOFT_INK, linewidth=1)
+    axis.plot([-20, 15], [-20, 15], color=maps.SOFT_INK, linewidth=1)
     axis.set_xlabel("Measured by the satellite (°C above or below the city average)")
     axis.set_ylabel("Predicted by the model (°C)")
     axis.set_title(f"Predictions for {settings.TEST_YEAR}, a year the model never saw", pad=12)
@@ -46,17 +46,25 @@ def main():
     answers = exam.take_exam(table)
     card = exam.report_card(table, answers)
     card.round(3).to_csv(files.output_path("model_scores.csv"), index=False)
-    print("\nWHERE is it hot? (miss in degrees C, smaller is better)")
+    print("\nWHERE is it hot? (miss in degrees C, smaller is better; explained: 1 is perfect)")
     print(card.round(2).to_string(index=False))
 
     ours, plain = exam.day_exam(table)
     print(f"\nHOW HOT is the whole city on an unseen day? Typical miss {ours:.1f} C "
           f"(always guessing the average day: {plain:.1f} C).")
 
-    changes = exam.places_that_changed(table, answers, 2018, 2020)
+    changes = exam.places_that_changed(table, answers)
     changes.round(3).to_csv(files.output_path("real_changes.csv"), index=False)
-    print("\nREAL CHANGES from 2018 to 2020 (degrees C, compared with the average city cell):")
+    print("\nREAL CHANGES between the first and the last two years "
+          "(degrees C, compared with the average city cell):")
     print(changes.round(2).to_string(index=False))
+
+    best = card[card["model"] == "physics + learning"].set_index("exam")
+    known, unseen = best.loc["new places"], best.loc[f"new places in {settings.TEST_YEAR}"]
+    files.remember(
+        miss_c=known["miss_city_c"], explained=known["explained_city"],
+        miss_test_year_c=unseen["miss_city_c"], explained_test_year=unseen["explained_city"],
+        miss_whole_day_c=ours)
 
     # The model we keep learns from all places, but still not from the test year.
     old_days = ~table["date"].str.startswith(str(settings.TEST_YEAR))
