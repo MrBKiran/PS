@@ -1,21 +1,25 @@
-# Where is the city hot, and what would cool it?
+# Where are India's big cities hot, and what would cool them?
 
 This project finds the hottest parts of a city from satellite pictures, works out
 what makes them hot, and plans where to paint roofs white or plant trees for a
-given amount of money. The example city is **Ahmedabad**. Everything runs on real,
-free data, and you do not need any account.
+given amount of money. It covers eight cities: **Ahmedabad, Bengaluru, Chennai, Delhi,
+Hyderabad, Kolkata, Mumbai and Pune**. Everything runs on real, free data, and you do
+not need any account.
 
-![Heat maps of Ahmedabad](outputs/ahmedabad/1_heat_maps.png)
+![Heat maps of all eight cities](outputs/all_cities.png)
+
+**[See all the cities side by side](outputs/README.md)**, with their hotspots, causes,
+plans and how far each one can be trusted.
 
 It is written for people who are new to this. Each step is one short file that you
 can read from top to bottom.
 
 ## Run it
 
-You need Python 3.11 or newer. The prepared data for Ahmedabad is already in the repo.
+You need Python 3.11 or newer. The prepared data for all eight cities is in the repo.
 
 ```bash
-git clone https://github.com/MrBKiran/PS.git
+git clone --depth 1 https://github.com/MrBKiran/PS.git
 cd PS
 python -m venv .venv
 .venv\Scripts\activate            # Windows
@@ -24,54 +28,52 @@ pip install -r requirements.txt
 python run_all.py
 ```
 
-It takes a minute or two, or longer if the computer is busy with other things. The maps, charts and tables land in `outputs/ahmedabad`.
+`--depth 1` skips the old versions, which makes the download smaller. The last line works on
+one city, Ahmedabad, and takes a few minutes. For the others:
 
-## What it found in Ahmedabad
+```bash
+python run_all.py delhi           # one city
+python run_all.py delhi mumbai    # a few cities
+python run_all.py all             # every city and the comparison, 10 to 20 minutes
+```
 
-All numbers are averages of 28 clear mornings (about 11 AM) between April and June,
-2018 to 2021.
+The maps, charts and tables land in `outputs/`, in one folder per city.
 
-**The hotspots are the factory belts.** 22 hotspots cover 1,540 hectares, where
-about 431,000 people live. The biggest ones are near Piplaj, Danilimda, Isanpur and
-Nava Naroda. The ground there is 51 to 54 °C, against 49 °C for the city as a whole.
+## What it found
 
-![Hotspots](outputs/ahmedabad/2_hotspots.png)
+All numbers are averages of clear mornings, around 10 to 11 AM, in each city's own hot season
+from 2016 to 2021.
 
-**Dry, hard surfaces drive the heat.** Factory areas are about 3.5 °C hotter than
-homes and shops. Groves are 3 °C cooler than average and open water almost 10 °C cooler.
-In this season the dry fields around the city are a little hotter than its homes and
-shops, so this is not the classic "hot city, cool countryside" picture.
+**Hotspots.** The eight cities have 281 hotspots, home to about 8.3 million people. A hotspot
+is a group of city cells that stands out from the rest of the *same* city, on the ground and
+in how it feels to a person.
 
-| What the model needs to know | Extra error without it, city cells |
-|---|---|
-| Is the surface dry or damp? | 0.91 °C |
-| Buildings and roads | 0.61 °C |
-| How much sunlight it reflects | 0.26 °C |
-| Vegetation | 0.11 °C |
-| Other land cover | 0.08 °C |
+**Dry, hard surfaces drive the heat.** In seven cities, whether the surface is dry or damp
+tells the model most. In Mumbai, buildings and roads come first. Factory areas are 1.8 to
+3.4 °C hotter than homes in every city.
 
-Weather decides about half of the story (46 %): it makes a whole day hot or mild.
-The other half is the place.
+**White roofs cool the surface most, trees help people in the street.** If each idea were used
+in all hotspots, the average over the eight cities would be:
 
-**White roofs cool the surface most, trees help people in the street.**
+| Idea | Surface cooling | Felt in the street |
+|---|---|---|
+| White roofs and trees | 2.4 °C | 0.5 °C |
+| White roofs | 2.2 °C | none |
+| Ponds | 1.1 °C | 0.2 °C |
+| Trees | 0.4 °C | 0.5 °C |
+| Roof gardens | 0.2 °C | none |
+| Light roads | 0.1 °C | a little warmer, from glare |
 
-![Cooling ideas](outputs/ahmedabad/6_cooling_ideas.png)
+**The plan for Rs 50 crore per city** is mostly white roofs. Treated places get 1.9 to 4.4 °C
+cooler on the surface, except in Delhi, where it is only 1.1 °C. In the street you would hardly
+feel it (0.1 °C or less), because roofs are up high. If the street matters more to you, raise
+`STREET_COUNTS` in `settings.py` and the plan will plant more trees.
 
-**The plan for Rs 50 crore** treats 821 hectares where about 395,000 people live:
+Each city's exact cells are in `outputs/<city>/plan.csv`, with latitude and longitude.
 
-| What | Hectares | Surface cooling | Felt in the street |
-|---|---|---|---|
-| White roofs | 647 | 2.6 °C | none |
-| White roofs and trees | 171 | 2.9 °C | 0.5 °C |
-| Ponds, or trees alone | 3 | 1.0 °C | 0.2 to 0.5 °C |
+![The plan for Mumbai](outputs/mumbai/7_plan.png)
 
-The exact cells are in `outputs/ahmedabad/plan.csv`, with latitude and longitude.
-Spending the same money on white roofs from the hottest cell downwards would reach
-people with 88 % of this cooling. Spending it all on trees would reach 19 %.
-
-![The plan](outputs/ahmedabad/7_plan.png)
-
-The cooling figures are estimates from the model. Nobody has measured this plan.
+The cooling figures are estimates from the model. Nobody has measured these plans.
 
 ## How it works
 
@@ -83,6 +85,7 @@ The cooling figures are estimates from the model. Nobody has measured this plan.
 | 4 | `step4_find_drivers.py` | Measure what makes some places hotter than others. |
 | 5 | `step5_test_cooling.py` | Try each cooling idea on the computer. |
 | 6 | `step6_make_plan.py` | Pick the best idea for each cell within the budget. |
+| 7 | `step7_compare_cities.py` | Put all the cities on one page. |
 
 The steps use small helper files in `heat/`. If you want to understand the project,
 read them in this order:
@@ -98,11 +101,11 @@ read them in this order:
 
 Physics gives a formula: sunlight comes in, and heat leaves by glowing, by wind, by
 evaporation and into the ground. It has seven numbers that we fit to the satellite.
-On its own the formula misses by about 1.8 °C. A machine learning model then learns
+On its own the formula misses by about 1.6 °C. A machine learning model then learns
 what the formula still gets wrong.
 
-Learning alone is just as accurate on the usual test, so why keep the physics? Because
-hardly any hectare of the city is really bright today. A model that only learns from
+Learning alone is almost as accurate on the usual test, so why keep the physics? Because
+hardly any hectare of these cities is really bright today. A model that only learns from
 examples has never seen one, so it cannot say what happens when we paint thousands of
 roofs. The formula can. The test with real changes below shows the difference.
 
@@ -110,63 +113,77 @@ roofs. The formula can. The test with real changes below shows the difference.
 
 **Test 1: hidden places and a hidden year.** We hid 2 km blocks, and all of 2021, while
 the model was learning. Then we asked how much hotter or cooler than average each hidden
-cell was. R² is 1 for a perfect answer and 0 for no skill.
+city cell was. R² is 1 for a perfect answer and 0 for no skill. Average over the eight cities,
+city cells only:
 
-| Model | Typical miss, new places | Typical miss, new places in 2021 | R² in 2021 |
-|---|---|---|---|
-| Same temperature everywhere | 3.22 °C | 3.36 °C | 0.00 |
-| Physics only | 1.87 °C | 1.82 °C | 0.71 |
-| Straight lines (linear regression) | 1.66 °C | 1.62 °C | 0.77 |
-| Learning only | 1.49 °C | 1.50 °C | 0.80 |
-| **Physics + learning (ours)** | **1.48 °C** | **1.54 °C** | **0.79** |
+| Model | Typical miss, new places | Typical miss, new places in 2021 |
+|---|---|---|
+| Same temperature everywhere | 2.27 °C | 2.02 °C |
+| Physics only | 1.82 °C | 1.59 °C |
+| Straight lines (linear regression) | 1.69 °C | 1.49 °C |
+| Learning only | 1.55 °C | 1.42 °C |
+| **Physics + learning (ours)** | **1.52 °C** | **1.35 °C** |
 
-**Test 2: how hot is the whole city on a new day?** Here we miss by 2.3 °C. That is only a
-little better than always guessing the average day (3.1 °C). So trust the map of *where*
-it is hot more than the exact temperature of one day.
+In 2021 our miss is between 1.1 °C (Hyderabad) and 1.7 °C (Mumbai). R² is between 0.42
+(Bengaluru) and 0.63 (Ahmedabad). Bengaluru, Chennai and Delhi are the weakest, so lean on
+them less. 2021 has only 3 to 5 clear mornings per city, so it is a small exam.
 
-**Test 3: places that really changed.** Between 2018 and 2020 some city cells became
-brighter or greener. We compared them with the average city cell.
+**Test 2: how hot is the whole city on a new day?** Here we miss by 1.3 to 3.6 °C, depending on
+the city. So trust the map of *where* it is hot more than the exact temperature of one day.
 
-| Cells that | How many | Real change | Our model | Learning only |
+**Test 3: places that really changed.** Some city cells became brighter, darker, greener or
+less green between 2016-2017 and 2020-2021. We compared them with the average city cell. All
+eight cities together:
+
+| Cells that became | How many | Real change | Our model | Learning only |
 |---|---|---|---|---|
-| became brighter | 895 | -0.41 °C | -0.46 °C | -0.21 °C |
-| became much brighter | 109 | -1.19 °C | -0.88 °C | -0.52 °C |
-| became greener | 866 | -0.17 °C | -0.27 °C | -0.24 °C |
+| only brighter | 1,170 | -0.31 °C | -0.43 °C | -0.21 °C |
+| only darker | 887 | +0.41 °C | +0.33 °C | +0.19 °C |
+| greener | 4,607 | -0.43 °C | -0.86 °C | -0.52 °C |
+| less green | 5,828 | +0.07 °C | +0.37 °C | +0.21 °C |
 
-This is the best evidence we have for the cooling figures, but it is not proof. Three
-things to keep in mind:
+This is the best evidence we have for the cooling figures, but it is not proof:
 
-- The real changes were much smaller than the ones in the plan, so the plan goes beyond
-  what has been tested.
-- The model is probably a bit too hopeful about greenery here.
-- We ran the same test in two other cities, and it was mixed. In Delhi, greener cells cooled
-  as predicted (0.89 against 0.90 °C), but brighter cells hardly cooled. In Hyderabad it was
-  the other way round: the brightest cells cooled by more than predicted, and greener cells
-  hardly at all. Those cities have fewer clear passes, so this may be noise.
+- **Brightness works about as the model says.** Brighter cells got about 70 % of the predicted
+  cooling, and darker cells heated up a little more than predicted. Single cities jump around
+  a lot: Mumbai and Hyderabad match, Ahmedabad and Chennai cooled much less than predicted,
+  and Delhi's brighter cells did not cool.
+- **The model is too hopeful about greenery.** Greener cells cooled only half as much as it
+  said. So the plans count only half of the cooling from plants and damp ground
+  (`GREENERY_COUNTS` in `settings.py`). We chose that half from this same test, so the test
+  no longer checks it. Cells that lost greenery hardly warmed at all.
+- **The real changes were small.** The plans go far beyond what has been tested, and nothing
+  here tests ponds, which Delhi's plan uses a lot.
 
 Try a few roofs and measure them before you spend real money.
 
 ### How good is each ingredient?
 
-- **Weather.** ERA5 was 1.9 °C cooler than the airport's thermometer on average over our 28
-  mornings. We did not correct for it, so the feels-like temperatures are likely too low.
-- **Greenness and albedo.** Against Sentinel-2 on three dates, albedo differs by 0.011 to
-  0.016 and NDVI by 0.036 to 0.047. Wetness is always 0.07 to 0.08 higher, which does not
-  matter because we only compare cells with each other. Run
+- **Weather.** ERA5 was 0.8 to 2.4 °C cooler than the airports' thermometers. We did not
+  correct for it, so the feels-like temperatures are likely too low.
+- **Greenness and albedo.** Checked against Sentinel-2 in Ahmedabad on three dates: albedo
+  differs by 0.011 to 0.016 and NDVI by 0.036 to 0.047. Wetness is always 0.07 to 0.08 higher,
+  which does not matter because we only compare cells with each other. Run
   `python extras/check_with_sentinel2.py` to see it.
-- **Hotspots.** 70 % of the hotspot area found in 2018 to 2020 is a hotspot in 2021 too.
+- **Hotspots.** Between 42 % (Bengaluru) and 79 % (Mumbai) of the hotspot area of the earlier
+  years is a hotspot in 2021 too.
 
 ### What this project does not know
 
-- **Only mornings.** Landsat passes at about 11 AM. Afternoons are hotter, and warm nights
+- **Only mornings.** Landsat passes at about 10 to 11 AM. Afternoons are hotter, and warm nights
   matter for health. We see neither.
-- **Surface is not air.** "2.6 °C cooler" is the temperature of roofs and ground seen from
+- **Surface is not air.** "2 °C cooler" is the temperature of roofs and ground seen from
   above. The air and the inside of a house cool down by a different, usually smaller, amount.
 - **One air temperature for the whole city.** ERA5 cells are 28 km wide, so the feels-like
   map only shows differences from ground heat, reflected sun and tree shade. Shadows of
   buildings are missing.
+- **Hills are ignored.** In Pune and Mumbai, slopes that face the sun are hotter. We tried adding
+  height and slope, and it made the answers better by less than 0.1 °C, so we kept it simple.
+- **Airports are hotspots too.** Runways are dry and hard. Hardly anybody lives there, so the
+  plans mostly skip them.
+- **The square is 30 km wide.** Suburbs outside it are missing, above all around Delhi and Mumbai.
 - **Wind barely counts.** With one wind value for the whole city per day, the formula cannot
-  learn much about wind and pushes that number to the edge of its allowed range.
+  learn much about wind. In six cities that number ends up at the edge of its allowed range.
 - **People means residents.** Workers in the factory belts are not counted there.
 - **Choices, not facts.** How many roofs can be painted, how many trees fit and what they
   cost are our assumptions. They are all in `settings.py`, with the sources we found. The
@@ -179,15 +196,13 @@ Try a few roofs and measure them before you spend real money.
 Open `settings.py`. You can change the budget, the prices, how bright the roofs get or
 which years to use, and then run `python run_all.py` again.
 
-For another city, set `CITY` to `"delhi"` or `"hyderabad"`, or add your own, and run:
+To add a city, copy one of the entries in `CITIES`, change it, and run it with fresh data:
 
 ```bash
-python run_all.py --download
+python run_all.py yourcity --download
 ```
 
-This downloads the parts of the files that cover your city, which takes several minutes.
-Delhi and Hyderabad have fewer clear passes (17 and 10, against 28), so lean on their
-results less, above all on anything about 2021.
+This downloads only the parts of the files that cover your city, which takes a few minutes.
 
 To check that nothing broke after a change, run `python -m pytest`.
 
