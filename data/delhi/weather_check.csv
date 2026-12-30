@@ -1,0 +1,4 @@
+quantity,passes_compared,era5_minus_airport,typical_gap
+air_temp,22,-1.68,1.8
+vapour,22,4.65,4.78
+wind,22,-0.25,1.19
